@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-11-29
+received (UTC): 2026-11-30 01:49:23.721299
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 123 stocks by trailing 20-session momentum through 2026-11-27.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "U",
+   "momentum_score": 0.842628
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "REGN",
+   "momentum_score": 0.635233
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CMG",
+   "momentum_score": 0.579284
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DIS",
+   "momentum_score": 0.441709
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "LOW",
+   "momentum_score": 0.422327
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "TGT",
+   "momentum_score": 0.398169
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "COST",
+   "momentum_score": 0.306391
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "HD",
+   "momentum_score": 0.30248
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MCD",
+   "momentum_score": 0.294195
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "RBLX",
+   "momentum_score": 0.281357
+  }
+ ]
+}

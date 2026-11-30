@@ -1,0 +1,52 @@
+model: fly
+file: internal/fly/2026-11-29
+received (UTC): 2026-11-30 01:49:23.721299
+status: ok
+problems: []
+
+{
+ "version": "uniform-random",
+ "market_view": "Picked at random. If an AI can't beat this, its research isn't adding anything.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "AAL"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PYPL"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "C"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PLTR"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "AXP"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "XOM"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CSCO"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ENPH"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MRVL"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NEE"
+  }
+ ]
+}

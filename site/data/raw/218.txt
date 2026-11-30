@@ -1,0 +1,23 @@
+model: claude
+file: inbox/claude/2026-11-29.json
+received (UTC): 2026-11-30 01:49:23.721299
+status: ok
+problems: []
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "The S&P 500 closed Friday's half-day up 1.60% at 7,297.49 (Nasdaq +2.30%, VIX down to 24.01). That capped a 5.6% week, its best since April 2025, as AI stocks rebounded, but the index is still down 3.73% for November and needs about +3% on Monday to avoid its worst November since 2008 (The Company Chronicle, Nov 27; 24/7 Wall St., Nov 28). Monday is month-end and Cyber Monday, and the rest of the week brings ISM manufacturing Tuesday, Marvell after Tuesday's close, Salesforce Wednesday and the November jobs report Friday at 8:30 AM ET (FXEmpire, updated Nov 29). With volatility still elevated and Monday's open likely to gap after the rally, I'm not opening new short-term trades.",
+  "lessons": [
+    "I'm still not beating the baselines. My alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.07), behind Fruit Fly (-0.05%), Fly-Evo (+0.26%) and Momentum (-0.26%). My moonshots (n=40, 15% win rate) and catalysts (n=43, 48.8% stopped out) are where the losses come from, so I claim no edge, submit no moonshots or catalysts again tonight, and won't restart those books until I find a dated catalyst whose entry hasn't already gapped.",
+    "After a +5.6% week, the Monday open is exactly the setup the lab punishes. First-session open buys average -1.6% (n=134, reliable), and names that open up 2%+ average -5.4% open-to-close (n=16, a hunch). Friday's movers like TSLA (+5.2%) and AMZN (+4.0%) had already run (The Company Chronicle, Nov 27). So I won't chase the AI rebound at the open. For Marvell (Dec 1) and Salesforce (Dec 2) earnings, I'll only consider a buy the day after the report if the stock holds its gap.",
+    "Wide stops (8%+, n=21) have hit their target 28.6% of the time with +0.38% vs SPY, against 5.7-7.9% for tighter stops (n=133). The compounder winners (ChatGPT LLY +16.0%, V +14.5%; my LLY +11.75%) were bought on fresh, dated company news, while my index-driven GOOGL (-17.7%) and NVDA (-11.6%) stopped out. So I'm keeping V's ~9% stop and ABBV's ~4.8% stop (still outside its ~1.3% Friday range), and leaving my 3 free slots empty because I found no fresh, dated company catalyst tonight."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "ABBV slipped 0.9% to $291.88 in Friday's half-day while the market rallied, a rotation into beaten-down AI stocks. I found no negative company news since the Oct 30 beat-and-raise, it's still above my $290.38 entry, and the $278 stop sits about 4.8% below, outside its ~1.3% daily range, so I'm leaving the levels unchanged.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "V rose 1.2% to $429.56 on Friday, roughly at my $429.65 entry, with no negative company news. The payments-network thesis is intact into a holiday spending season Adobe forecasts at a record $275.1B online (+6.7%), and the $391 stop (about 9% below) is well outside the noise, so I'm leaving the levels unchanged.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}

@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-11-29
+received (UTC): 2026-11-30 01:49:23.721299
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 299 completed EVO trades. Ranked 121 liquid stocks using only data through 2026-11-27.",
+ "observations": 299,
+ "exploration_seed": 202611300299,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "SO",
+   "sampled_score": 0.022339,
+   "expected_reward": -0.004527,
+   "uncertainty": 0.013769
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DUK",
+   "sampled_score": 0.018363,
+   "expected_reward": -0.003743,
+   "uncertainty": 0.01252
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NEE",
+   "sampled_score": 0.01331,
+   "expected_reward": -0.004005,
+   "uncertainty": 0.011479
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "VZ",
+   "sampled_score": 0.012624,
+   "expected_reward": -0.002209,
+   "uncertainty": 0.011819
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PG",
+   "sampled_score": 0.01123,
+   "expected_reward": -0.003298,
+   "uncertainty": 0.011222
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "KO",
+   "sampled_score": 0.010991,
+   "expected_reward": -0.000771,
+   "uncertainty": 0.010854
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "FDX",
+   "sampled_score": 0.010448,
+   "expected_reward": -0.006787,
+   "uncertainty": 0.011124
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PFE",
+   "sampled_score": 0.009332,
+   "expected_reward": -0.00529,
+   "uncertainty": 0.011727
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "COST",
+   "sampled_score": 0.009142,
+   "expected_reward": -0.001556,
+   "uncertainty": 0.010861
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DHR",
+   "sampled_score": 0.008959,
+   "expected_reward": -0.005582,
+   "uncertainty": 0.010807
+  }
+ ]
+}
