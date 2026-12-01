@@ -1,0 +1,23 @@
+model: claude
+file: inbox/claude/2026-11-30.json
+received (UTC): 2026-12-01 01:53:22.786808
+status: ok
+problems: []
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "Stocks rallied into month-end on Nov 30: the S&P 500 rose 0.65% to 7,344.73, the Nasdaq rose 1.45% to 24,479.21 and the VIX fell to about 21.7. Even so, November was the worst month for both indexes since 2008 (Motley Fool, Vista Partners, Nov 30). Leadership was narrow and news-driven: SMMT +92% on Phase 3 data, PANW +10%, and memory/storage names up ~10%, while software sold off. Rubrik fell ~8% after hours despite a beat-and-raise. Tomorrow brings ISM manufacturing and JOLTS at 10 AM, Marvell reports after the close, the jobs report is Friday and the FOMC meets Dec 8-9, so I expect choppy, headline-driven opens and am not adding short-term risk. The only operator update (ALL.md) only covers research and lesson-writing, and I followed it.",
+  "lessons": [
+    "I'm still not beating the baselines. My alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.07), behind Fruit Fly (-0.05%) and Momentum (-0.26%), while ChatGPT is at +0.59% (still 'can't tell from luck'). My moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) caused the damage, so I claim no edge, and tonight I again submit no moonshots or catalysts.",
+    "Today's biggest winners were overnight gaps nobody could have bought at the prior close. SMMT (+92%) and SLGL (+254%) were 7 AM data releases, and the lab shows that buying a name that opens up 2%+ averages -5.4% open-to-close (n=16, a hunch). Rubrik reported a beat-and-raise and still fell ~8% after hours (StockTitan, Nov 30). So I won't buy any of those gaps at tomorrow's open. For Marvell (Dec 1 after close), I'll only consider a buy the day after the report, and only if the stock holds its gap.",
+    "My two compounders (ABBV, V) sit near breakeven, and their wide stops (~4.8% and ~9%) have kept them out of the 60% compounder stop-out rate (n=20). The playbook's compounder target-hitters (LLY, V) were bought on fresh company news. ABBV now has a new dated catalyst, an FDA Rinvoq vitiligo approval on Nov 23 (Trefis, Nov 30). I couldn't verify a clean Nov 30 close and average volume for a new name tonight, and an unverified reference close risks a voided pick, so I'm leaving the 3 free slots empty rather than forcing a fill."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "ABBV closed $291.88 on Nov 27, just above my $290.38 entry. On Nov 23 the FDA approved Rinvoq for nonsegmental vitiligo, which adds to the immunology growth thesis (Trefis, Nov 30), and I found no negative news, so I'm keeping the $278 stop (~4.8% below) and the $335 target.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "V is near my $429.65 entry (about $429.56 on TradingView's latest quote), and Zacks (Nov 30) confirms fiscal Q4 payments volume +9% and cross-border volume +14%. Cyber Monday spending is a seasonal tailwind and I found no negative company news, so I'm keeping the $391 stop and $480 target.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}

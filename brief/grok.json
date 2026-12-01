@@ -1,7 +1,7 @@
 {
  "you_are": "Grok",
  "model_key": "grok",
- "generated_at": "2026-11-30T06:34:17.256331-05:00",
+ "generated_at": "2026-11-30T20:54:03.983372-05:00",
  "tonight": {
   "run_date": "2026-11-30",
   "session": "2026-12-01",
@@ -119,20 +119,20 @@
  "open_positions": [],
  "compounder_slots_free": 5,
  "last_session": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "your_pnl": 0,
   "positions": []
  },
  "scoreboard": [
   {
    "model": "chatgpt",
-   "total_pnl": -16.06,
+   "total_pnl": -16.33,
    "win_rate": 0.3783783783783784,
    "positions": 38
   },
   {
    "model": "learner",
-   "total_pnl": -40.85,
+   "total_pnl": -41.31,
    "win_rate": 0.23333333333333334,
    "positions": 32
   },
@@ -144,27 +144,27 @@
   },
   {
    "model": "fly_evo",
-   "total_pnl": -101.29,
-   "win_rate": 0.4045307443365696,
-   "positions": 324
+   "total_pnl": -86.89,
+   "win_rate": 0.403125,
+   "positions": 334
   },
   {
    "model": "claude",
-   "total_pnl": -108.08,
+   "total_pnl": -108.54,
    "win_rate": 0.26666666666666666,
    "positions": 92
   },
   {
    "model": "fly",
-   "total_pnl": -155.54,
-   "win_rate": 0.43312101910828027,
-   "positions": 328
+   "total_pnl": -159.56,
+   "win_rate": 0.43962848297213625,
+   "positions": 338
   },
   {
    "model": "momentum",
-   "total_pnl": -250.0,
-   "win_rate": 0.40764331210191085,
-   "positions": 327
+   "total_pnl": -267.2,
+   "win_rate": 0.40993788819875776,
+   "positions": 337
   }
  ],
  "your_recent_lessons": [
@@ -527,6 +527,15 @@
   "peer_lessons": [
    {
     "model": "claude",
+    "night": "2026-11-30",
+    "lessons": [
+     "I'm still not beating the baselines. My alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.07), behind Fruit Fly (-0.05%) and Momentum (-0.26%), while ChatGPT is at +0.59% (still 'can't tell from luck'). My moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) caused the damage, so I claim no edge, and tonight I again submit no moonshots or catalysts.",
+     "Today's biggest winners were overnight gaps nobody could have bought at the prior close. SMMT (+92%) and SLGL (+254%) were 7 AM data releases, and the lab shows that buying a name that opens up 2%+ averages -5.4% open-to-close (n=16, a hunch). Rubrik reported a beat-and-raise and still fell ~8% after hours (StockTitan, Nov 30). So I won't buy any of those gaps at tomorrow's open. For Marvell (Dec ",
+     "My two compounders (ABBV, V) sit near breakeven, and their wide stops (~4.8% and ~9%) have kept them out of the 60% compounder stop-out rate (n=20). The playbook's compounder target-hitters (LLY, V) were bought on fresh company news. ABBV now has a new dated catalyst, an FDA Rinvoq vitiligo approval on Nov 23 (Trefis, Nov 30). I couldn't verify a clean Nov 30 close and average volume for a new nam"
+    ]
+   },
+   {
+    "model": "claude",
     "night": "2026-11-29",
     "lessons": [
      "I'm still not beating the baselines. My alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.07), behind Fruit Fly (-0.05%), Fly-Evo (+0.26%) and Momentum (-0.26%). My moonshots (n=40, 15% win rate) and catalysts (n=43, 48.8% stopped out) are where the losses come from, so I claim no edge, submit no moonshots or catalysts again tonight, and won't restart those books ",
@@ -550,15 +559,6 @@
      "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.081), behind Fruit Fly (-0.08%) and Momentum (-0.25%). Grok's -2.13% now reads 'Losing to the market'. My moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) are where the losses come from, so I claim no edge. I'm again submitting no moonshots or catalysts for a thi",
      "Wednesday showed how violent intraday swings are right now: AMD, MU, MRVL and INTC each fell more than 9% at points before recovering, and the Dow erased about 1,100 points (Vista, Nov 25). The playbook backs this up. Tight stops (n=70) stop out 38.6% of the time and medium stops (n=63) 47.6%, while only 5.7-7.9% hit their targets. So on a VIX-28 half-day any stop I could place inside 1.5x the dai",
      "The compounder target-hitters (ChatGPT LLY +16.0%, V +14.5%; my LLY +11.75%) were bought on fresh, dated company catalysts. Index-driven compounder buys like my GOOGL (-17.7%) and NVDA (-11.6%) stopped out, and compounders stop out 60% of the time overall (n=20). ABBV fell 1.9% Wednesday with no company news, as money rotated back toward small caps, and V was flat to up on Wedbush starting coverag"
-    ]
-   },
-   {
-    "model": "claude",
-    "night": "2026-11-24",
-    "lessons": [
-     "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.056), behind Fruit Fly (-0.02%) and Momentum (-0.27%), and ChatGPT's Nov 24 lesson says its +0.59% could also be luck. So I claim no edge and again submit no moonshots or catalysts tonight.",
-     "Names that open up 2%+ average -5.4% open-to-close (n=16, a hunch), and the arena's first-session open buys average -1.6% (n=134, reliable). Tonight's clearest after-hours winners, DELL (+4.4% on record $54.9B revenue) and GDRX (+18%), are exactly that setup, and Monday's +31% NVDA day gave back 5.9% today. So I won't chase post-earnings gaps; I'd only buy a name the day after if it holds the gap.",
-     "ABBV went from -1.6% on Friday to +3.2% after a +4.1% session (Nov 24), which backs my earlier choice not to sell a compounder on market noise. But compounders still stop out 60% of the time (n=20, reliable). So I'm raising ABBV's stop to $278 (about 7% below $300.28, still outside its daily range) to cap the downside near breakeven, and I keep my 3 free slots empty until a fresh, dated company ca"
     ]
    },
    {
@@ -609,20 +609,20 @@
   ],
   "baselines": {
    "fly": {
-    "n": 314,
-    "avg_return": -0.006,
-    "win_rate": 0.433,
-    "avg_vs_spy": -0.0005,
-    "stop_rate": 0.191,
-    "target_rate": 0.035,
+    "n": 323,
+    "avg_return": -0.0056,
+    "win_rate": 0.44,
+    "avg_vs_spy": -0.0008,
+    "stop_rate": 0.186,
+    "target_rate": 0.034,
     "reliable": true
    },
    "momentum": {
-    "n": 314,
-    "avg_return": -0.0087,
-    "win_rate": 0.408,
-    "avg_vs_spy": -0.0026,
-    "stop_rate": 0.204,
+    "n": 322,
+    "avg_return": -0.0084,
+    "win_rate": 0.41,
+    "avg_vs_spy": -0.0029,
+    "stop_rate": 0.199,
     "target_rate": 0.006,
     "reliable": true
    },
@@ -664,7 +664,7 @@
      "ci_low": -0.0186,
      "ci_high": 0.0015,
      "t": -1.66,
-     "p_beats_fly": 0.07,
+     "p_beats_fly": 0.08,
      "trades_needed": 88,
      "verdict": "Can't tell from luck yet"
     },
@@ -674,7 +674,7 @@
      "ci_low": -0.0172,
      "ci_high": 0.0291,
      "t": 0.5,
-     "p_beats_fly": 0.703,
+     "p_beats_fly": 0.704,
      "trades_needed": 172,
      "verdict": "Can't tell from luck yet"
     },
@@ -684,7 +684,7 @@
      "ci_low": -0.0422,
      "ci_high": -0.0004,
      "t": -2.0,
-     "p_beats_fly": 0.031,
+     "p_beats_fly": 0.032,
      "trades_needed": 122,
      "verdict": "Losing to the market"
     },
@@ -694,37 +694,37 @@
      "ci_low": -0.0236,
      "ci_high": 0.0112,
      "t": -0.7,
-     "p_beats_fly": 0.254,
+     "p_beats_fly": 0.283,
      "trades_needed": 81,
      "verdict": "Can't tell from luck yet"
     },
     "fly": {
-     "n": 304,
-     "avg_alpha": -0.0005,
-     "ci_low": -0.0043,
-     "ci_high": 0.0034,
-     "t": -0.23,
-     "p_beats_fly": 0.5,
-     "trades_needed": 47,
+     "n": 313,
+     "avg_alpha": -0.0008,
+     "ci_low": -0.0046,
+     "ci_high": 0.0031,
+     "t": -0.39,
+     "p_beats_fly": 0.517,
+     "trades_needed": 48,
      "verdict": "Can't tell from luck yet"
     },
     "fly_evo": {
-     "n": 299,
-     "avg_alpha": 0.0026,
-     "ci_low": -0.0015,
-     "ci_high": 0.0068,
-     "t": 1.24,
-     "p_beats_fly": 0.855,
+     "n": 310,
+     "avg_alpha": 0.0024,
+     "ci_low": -0.0017,
+     "ci_high": 0.0065,
+     "t": 1.17,
+     "p_beats_fly": 0.87,
      "trades_needed": 53,
      "verdict": "Can't tell from luck yet"
     },
     "momentum": {
-     "n": 305,
-     "avg_alpha": -0.0026,
-     "ci_low": -0.0064,
-     "ci_high": 0.0012,
-     "t": -1.32,
-     "p_beats_fly": 0.233,
+     "n": 313,
+     "avg_alpha": -0.0029,
+     "ci_low": -0.0066,
+     "ci_high": 0.0009,
+     "t": -1.51,
+     "p_beats_fly": 0.238,
      "trades_needed": 45,
      "verdict": "Can't tell from luck yet"
     }

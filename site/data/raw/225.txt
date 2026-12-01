@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-11-30
+received (UTC): 2026-12-01 01:53:22.786808
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 85 stocks by trailing 20-session momentum through 2026-11-30.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "CMG",
+   "momentum_score": 0.501411
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DIS",
+   "momentum_score": 0.477285
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "LOW",
+   "momentum_score": 0.396039
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "GE",
+   "momentum_score": 0.297217
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "AMZN",
+   "momentum_score": 0.22954
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PG",
+   "momentum_score": 0.211487
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SCHW",
+   "momentum_score": 0.196593
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "HPQ",
+   "momentum_score": 0.195969
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "BRK.B",
+   "momentum_score": 0.174916
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "GOOGL",
+   "momentum_score": 0.164237
+  }
+ ]
+}
