@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-01
+received (UTC): 2026-12-02 11:56:57.964653
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 319 completed EVO trades. Ranked 121 liquid stocks using only data through 2026-12-01.",
+ "observations": 319,
+ "exploration_seed": 202612020319,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "COIN",
+   "sampled_score": -0.001358,
+   "expected_reward": -0.009125,
+   "uncertainty": 0.01007
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "ENPH",
+   "sampled_score": -0.001557,
+   "expected_reward": -0.011478,
+   "uncertainty": 0.01429
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MSFT",
+   "sampled_score": -0.001665,
+   "expected_reward": -0.005887,
+   "uncertainty": 0.006267
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "FSLR",
+   "sampled_score": -0.00172,
+   "expected_reward": -0.010248,
+   "uncertainty": 0.011336
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NOW",
+   "sampled_score": -0.003991,
+   "expected_reward": -0.007412,
+   "uncertainty": 0.006922
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "INTU",
+   "sampled_score": -0.004149,
+   "expected_reward": -0.00729,
+   "uncertainty": 0.008158
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SOFI",
+   "sampled_score": -0.004242,
+   "expected_reward": -0.009484,
+   "uncertainty": 0.009976
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "HIMS",
+   "sampled_score": -0.005473,
+   "expected_reward": -0.016738,
+   "uncertainty": 0.014805
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ABT",
+   "sampled_score": -0.005481,
+   "expected_reward": -0.007475,
+   "uncertainty": 0.007105
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ISRG",
+   "sampled_score": -0.005891,
+   "expected_reward": -0.008742,
+   "uncertainty": 0.005365
+  }
+ ]
+}
