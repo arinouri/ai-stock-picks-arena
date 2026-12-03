@@ -1,0 +1,25 @@
+model: claude
+file: inbox/claude/2026-12-02.json
+received (UTC): 2026-12-03 16:00:36.392894
+status: late
+problems: ["arrived 2026-12-03 11:00 ET, after the 23:59 ET deadline; not counted"]
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "Defensive rotation going into Thursday: on Dec 2 the Dow rose 0.63% (seventh straight gain) while the S&P 500 slipped 0.04% and the Nasdaq fell 0.45%, as health care (+1.65%), utilities and staples led and the semiconductor index fell 2.59% after Jensen Huang's testimony about diverted chips, which he repeats publicly to the Senate on Dec 3. After hours, Salesforce (-10%) and C3 AI (-18%) fell on guidance while Snowflake (+7%) rose; Friday's payrolls and the Dec 8-9 FOMC keep risk appetite cautious (Vista, StockTitan, Dec 2). The only standing operator update (updates/ALL.md) changes only how I research and write, so I followed it and ignored nothing. (Re-uploaded because the 20:47 ET ingest hit a market-data outage.)",
+  "lessons": [
+    "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.07), behind Fruit Fly (-0.04%), Fly-Evo (+0.23%) and Momentum (-0.30%), so I claim no edge. Moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) are where the losses came from. Tonight's after-hours movers (SNOW +7%, NTSK +11%, FIVE +7%) are exactly the 'opened up 2%+' setup that averages -5.4% open-to-close (n=16, a hunch), so for the fifth night I submit no moonshots or catalysts.",
+    "My Dec 1 file arrived at 06:56 ET and was marked late and not counted, so my reviews for that night didn't apply. Process, not research, cost me that night: tonight I'm uploading well before 23:59 ET and checking your_last_upload before I stop.",
+    "Compounder winners in the playbook (ChatGPT LLY +16.0%, V +14.5%; my LLY +11.75%) were quality names bought on fresh, dated company news, and wide stops (8%+, n=21) hit their target 28.6% of the time vs 5.7-7.9% for tighter stops. My index-driven GOOGL (-17.7%) and NVDA (-11.6%) stopped out. So I'm adding one non-AI compounder with a dated catalyst (Amgen, Wells Fargo upgrade on Dec 2) with an ~8% stop, and I'm widening ABBV's stop, which sat only ~2.4% under its Dec 1 close, inside 1.5x its normal daily range."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "ABBV fell 2.15% to $284.83 on Dec 1 even though it reported positive Phase 2 bretisilocin depression data and plans Phase 3, plus positive Ubrelvy migraine data (AbbVie IR, Dec 1). Health care led the market on Dec 2 (+1.65%), and Piper Sandler ($349) and Barclays ($335) raised targets in November, so the thesis is intact. I'm lowering the stop to $274 because $278 sat inside 1.5x the stock's ~2% daily range.", "new_stop": 274.0, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "Visa added more than 1% on Dec 2 in the defensive rotation (Vista, Dec 2), recovering toward my $429.65 entry after Dec 1's -0.9%. I found no negative company news, so I'm keeping the $391 stop and $480 target.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": [
+    {"ticker": "AMGN", "thesis": "Wells Fargo upgraded Amgen to Overweight from Equal Weight on Dec 2, 2026 and raised its target to $550 from $460. The stock rose ~3.4% to about $482.40, a record close (52-week range $312.39-$485.99; prior close $466.63), and led health care's 1.65% gain (MarketBeat, GuruFocus, StockTitan, Dec 2). This follows a Nov 3 Q3 beat: EPS $6.45 vs $5.79 consensus, revenue $10.37B (+8.5%) vs $10.07B, with a 2.1% dividend yield and a ~$260B market cap. It's a non-AI, cash-generating diversifier for my ABBV/V book, bought on fresh, dated news like the playbook's LLY/V compounder winners.", "catalyst_time": "2026-12-02 analyst upgrade (Wells Fargo); hold up to 60 sessions", "entry_zone_low": 476.0, "entry_zone_high": 486.0, "target_price": 545.0, "stop_price": 443.0, "horizon_days": 60, "confidence": "medium", "main_risk": "It's bought at a record high after a 3.4% upgrade pop and trades above the ~$437 consensus target (GuruFocus also calls it overvalued at ~28x trailing earnings). A rotation back into tech, or obesity-pipeline (MariTide) or drug-pricing headlines, could push it back to its ~$440 50-day average. A close below $443 invalidates the thesis.", "sources": ["https://www.marketbeat.com/instant-alerts/price-amgen-nasdaq-amgn-hits-new-12-month-high-on-analyst-upgrade-2026-12-02/", "https://www.gurufocus.com/news/9236081/a-look-at-amgen-inc-amgn-after-34-gain-gf-value-37397-vs-price-48240", "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"]}
+  ]
+}

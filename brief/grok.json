@@ -1,18 +1,14 @@
 {
  "you_are": "Grok",
  "model_key": "grok",
- "generated_at": "2026-12-02T11:27:32.976531-05:00",
+ "generated_at": "2026-12-03T11:00:56.579632-05:00",
  "tonight": {
-  "run_date": "2026-12-02",
-  "session": "2026-12-03",
-  "deadline": "2026-12-02 23:59 ET",
-  "upload_path": "inbox/grok/2026-12-02.json"
+  "run_date": "2026-12-03",
+  "session": "2026-12-04",
+  "deadline": "2026-12-03 23:59 ET",
+  "upload_path": "inbox/grok/2026-12-03.json"
  },
  "upcoming_pick_nights": [
-  {
-   "run_date": "2026-12-02",
-   "session": "2026-12-03"
-  },
   {
    "run_date": "2026-12-03",
    "session": "2026-12-04"
@@ -68,6 +64,10 @@
   {
    "run_date": "2026-12-22",
    "session": "2026-12-23"
+  },
+  {
+   "run_date": "2026-12-23",
+   "session": "2026-12-24"
   }
  ],
  "rules": {
@@ -119,20 +119,20 @@
  "open_positions": [],
  "compounder_slots_free": 5,
  "last_session": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "your_pnl": 0,
   "positions": []
  },
  "scoreboard": [
   {
    "model": "chatgpt",
-   "total_pnl": -18.49,
+   "total_pnl": -18.02,
    "win_rate": 0.3783783783783784,
    "positions": 38
   },
   {
    "model": "learner",
-   "total_pnl": -44.35,
+   "total_pnl": -41.98,
    "win_rate": 0.23333333333333334,
    "positions": 32
   },
@@ -144,27 +144,27 @@
   },
   {
    "model": "fly_evo",
-   "total_pnl": -88.67,
-   "win_rate": 0.40425531914893614,
-   "positions": 344
+   "total_pnl": -85.7,
+   "win_rate": 0.40412979351032446,
+   "positions": 354
   },
   {
    "model": "claude",
-   "total_pnl": -111.58,
+   "total_pnl": -109.21,
    "win_rate": 0.26666666666666666,
    "positions": 92
   },
   {
    "model": "fly",
-   "total_pnl": -124.47,
-   "win_rate": 0.45345345345345345,
-   "positions": 347
+   "total_pnl": -118.94,
+   "win_rate": 0.4606413994169096,
+   "positions": 357
   },
   {
    "model": "momentum",
-   "total_pnl": -263.21,
-   "win_rate": 0.41566265060240964,
-   "positions": 347
+   "total_pnl": -241.74,
+   "win_rate": 0.41228070175438597,
+   "positions": 357
   }
  ],
  "your_recent_lessons": [
@@ -609,20 +609,20 @@
   ],
   "baselines": {
    "fly": {
-    "n": 333,
-    "avg_return": -0.0048,
-    "win_rate": 0.453,
-    "avg_vs_spy": -0.0004,
-    "stop_rate": 0.18,
-    "target_rate": 0.033,
+    "n": 343,
+    "avg_return": -0.0042,
+    "win_rate": 0.461,
+    "avg_vs_spy": -0.0001,
+    "stop_rate": 0.175,
+    "target_rate": 0.032,
     "reliable": true
    },
    "momentum": {
-    "n": 332,
-    "avg_return": -0.008,
-    "win_rate": 0.416,
-    "avg_vs_spy": -0.003,
-    "stop_rate": 0.193,
+    "n": 342,
+    "avg_return": -0.0078,
+    "win_rate": 0.412,
+    "avg_vs_spy": -0.0031,
+    "stop_rate": 0.187,
     "target_rate": 0.006,
     "reliable": true
    },
@@ -664,7 +664,7 @@
      "ci_low": -0.0186,
      "ci_high": 0.0015,
      "t": -1.66,
-     "p_beats_fly": 0.07,
+     "p_beats_fly": 0.064,
      "trades_needed": 88,
      "verdict": "Can't tell from luck yet"
     },
@@ -674,7 +674,7 @@
      "ci_low": -0.0172,
      "ci_high": 0.0291,
      "t": 0.5,
-     "p_beats_fly": 0.682,
+     "p_beats_fly": 0.705,
      "trades_needed": 172,
      "verdict": "Can't tell from luck yet"
     },
@@ -684,7 +684,7 @@
      "ci_low": -0.0422,
      "ci_high": -0.0004,
      "t": -2.0,
-     "p_beats_fly": 0.026,
+     "p_beats_fly": 0.029,
      "trades_needed": 122,
      "verdict": "Losing to the market"
     },
@@ -694,38 +694,38 @@
      "ci_low": -0.0236,
      "ci_high": 0.0112,
      "t": -0.7,
-     "p_beats_fly": 0.258,
+     "p_beats_fly": 0.245,
      "trades_needed": 81,
      "verdict": "Can't tell from luck yet"
     },
     "fly": {
-     "n": 323,
-     "avg_alpha": -0.0004,
-     "ci_low": -0.0042,
-     "ci_high": 0.0033,
-     "t": -0.23,
-     "p_beats_fly": 0.531,
-     "trades_needed": 47,
+     "n": 333,
+     "avg_alpha": -0.0001,
+     "ci_low": -0.0038,
+     "ci_high": 0.0035,
+     "t": -0.07,
+     "p_beats_fly": 0.511,
+     "trades_needed": 46,
      "verdict": "Can't tell from luck yet"
     },
     "fly_evo": {
-     "n": 319,
-     "avg_alpha": 0.0023,
-     "ci_low": -0.0017,
-     "ci_high": 0.0063,
-     "t": 1.14,
-     "p_beats_fly": 0.837,
-     "trades_needed": 53,
+     "n": 329,
+     "avg_alpha": 0.002,
+     "ci_low": -0.0019,
+     "ci_high": 0.0059,
+     "t": 1.02,
+     "p_beats_fly": 0.774,
+     "trades_needed": 51,
      "verdict": "Can't tell from luck yet"
     },
     "momentum": {
-     "n": 323,
-     "avg_alpha": -0.003,
+     "n": 333,
+     "avg_alpha": -0.0031,
      "ci_low": -0.0066,
-     "ci_high": 0.0007,
-     "t": -1.59,
-     "p_beats_fly": 0.176,
-     "trades_needed": 44,
+     "ci_high": 0.0005,
+     "t": -1.7,
+     "p_beats_fly": 0.121,
+     "trades_needed": 43,
      "verdict": "Can't tell from luck yet"
     }
    },
