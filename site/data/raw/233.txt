@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-03
+received (UTC): 2026-12-04 03:51:43.155759
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 334 completed EVO trades. Ranked 126 liquid stocks using only data through 2026-12-03.",
+ "observations": 334,
+ "exploration_seed": 202612040334,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "MSFT",
+   "sampled_score": 0.009648,
+   "expected_reward": -0.003713,
+   "uncertainty": 0.008799
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "KO",
+   "sampled_score": 0.007197,
+   "expected_reward": -0.005352,
+   "uncertainty": 0.008079
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "WMT",
+   "sampled_score": 0.007127,
+   "expected_reward": -0.005212,
+   "uncertainty": 0.008102
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "JNJ",
+   "sampled_score": 0.00672,
+   "expected_reward": -0.005436,
+   "uncertainty": 0.007506
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "BRK.B",
+   "sampled_score": 0.006165,
+   "expected_reward": -0.006088,
+   "uncertainty": 0.009147
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "COST",
+   "sampled_score": 0.005912,
+   "expected_reward": -0.006256,
+   "uncertainty": 0.008103
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CRM",
+   "sampled_score": 0.005471,
+   "expected_reward": -0.004477,
+   "uncertainty": 0.008015
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "T",
+   "sampled_score": 0.00545,
+   "expected_reward": -0.006427,
+   "uncertainty": 0.008035
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NOW",
+   "sampled_score": 0.005306,
+   "expected_reward": -0.005311,
+   "uncertainty": 0.007253
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ABBV",
+   "sampled_score": 0.004678,
+   "expected_reward": -0.006116,
+   "uncertainty": 0.007863
+  }
+ ]
+}
