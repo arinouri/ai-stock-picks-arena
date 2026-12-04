@@ -33,12 +33,12 @@ Alpha = a trade's return after costs minus the S&P 500 over the same days. The r
 | Contestant | Trades | Avg vs S&P | 95% range | Beats random? | Verdict |
 |---|---|---|---|---|---|
 | claude | 84 | -0.86% | -1.86% to +0.15% | 7% | Can't tell from luck yet |
-| chatgpt | 31 | +0.59% | -1.72% to +2.91% | 71% | Can't tell from luck yet |
-| grok | 27 | -2.13% | -4.22% to -0.04% | 4% | Losing to the market |
-| learner | 26 | -0.62% | -2.36% to +1.12% | 25% | Can't tell from luck yet |
-| fly | 339 | -0.06% | -0.43% to +0.31% | 50% | Can't tell from luck yet |
-| fly_evo | 334 | +0.20% | -0.18% to +0.59% | 83% | Can't tell from luck yet |
-| momentum | 340 | -0.29% | -0.65% to +0.07% | 20% | Can't tell from luck yet |
+| chatgpt | 31 | +0.59% | -1.72% to +2.91% | 69% | Can't tell from luck yet |
+| grok | 27 | -2.13% | -4.22% to -0.04% | 3% | Losing to the market |
+| learner | 26 | -0.62% | -2.36% to +1.12% | 24% | Can't tell from luck yet |
+| fly | 348 | -0.03% | -0.39% to +0.34% | 49% | Can't tell from luck yet |
+| fly_evo | 344 | +0.19% | -0.18% to +0.57% | 80% | Can't tell from luck yet |
+| momentum | 348 | -0.25% | -0.60% to +0.11% | 18% | Can't tell from luck yet |
 
 ## Execution lab (shadow test, scores unchanged)
 
@@ -53,8 +53,8 @@ Across 134 first-session trades by the AIs, buying at the open averaged -1.60% b
 
 ## Baselines (luck and simple rules)
 
-- **fly**: 349 trades, avg -0.4%, win rate 46.1%
-- **momentum**: 349 trades, avg -0.7%, win rate 41.3%
+- **fly**: 358 trades, avg -0.4%, win rate 46.1%
+- **momentum**: 357 trades, avg -0.7%, win rate 41.5%
 - **learner**: 30 trades, avg -1.4%, win rate 23.3%
 
 ## Recent winners

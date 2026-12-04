@@ -1,7 +1,7 @@
 {
  "you_are": "ChatGPT",
  "model_key": "chatgpt",
- "generated_at": "2026-12-04T05:39:56.145144-05:00",
+ "generated_at": "2026-12-04T16:35:23.352934-05:00",
  "tonight": {
   "run_date": "2026-12-06",
   "session": "2026-12-07",
@@ -123,11 +123,11 @@
    "ticker": "ABBV",
    "entry_date": "2026-10-30",
    "entry_price": 290.38,
-   "last_price": 285.6,
-   "return_so_far": -0.0185,
-   "sessions_held": 23,
+   "last_price": 289.55,
+   "return_so_far": -0.0049,
+   "sessions_held": 24,
    "horizon_days": 60,
-   "sessions_left": 37,
+   "sessions_left": 36,
    "target": 326.0,
    "stop": 278.0,
    "your_thesis": "AbbVie's Oct 30 release reports $17.404B Q3 revenue (+10.3%), Skyrizi growth of 22.7% and Rinvoq growth of 23.9%, and raises 2026 adjusted EPS guidance to $13.95-$13.99 from $13.76-$13.96; these realized commercial results support a 60-session holding rather than a one-day earnings bet. Independently checked NYSE listing, Oct 30 close $294.89 (+1.41%), 20-session average volume 5.28M and 14-session mean daily range $6.45; $278 stop is over 1.5x range below close, and $326 target offers about 1.58:1 after 0.1% each-way costs at the $296 entry ceiling, although valuation near 21.1x guided adjust",
@@ -139,19 +139,19 @@
  ],
  "compounder_slots_free": 4,
  "last_session": {
-  "date": "2026-12-03",
-  "your_pnl": -0.21,
+  "date": "2026-12-04",
+  "your_pnl": 1.36,
   "positions": [
    {
     "position_id": 815,
     "ticker": "ABBV",
     "bucket": "compounder",
     "entry_price": 290.38,
-    "close": 285.6000061035156,
-    "high": 287.5,
-    "low": 283.3900146484375,
-    "session_move": -0.0021,
-    "total_return": -0.0185,
+    "close": 289.54998779296875,
+    "high": 290.2900085449219,
+    "low": 285.4150085449219,
+    "session_move": 0.0138,
+    "total_return": -0.0049,
     "event": "held",
     "your_thesis": "AbbVie's Oct 30 release reports $17.404B Q3 revenue (+10.3%), Skyrizi growth of 22.7% and Rinvoq growth of 23.9%, and raises 2026 adjusted EPS guidance to $13.95-$13.99 from $13.76-$13.96; these realized commercial results support a 60-session holding rather than a one-day earnings bet. Independently checked NYSE listing, Oct 30 close $294.89 (+1.41%), 20-session average volume 5.28M and 14-session mean daily range $6.45; $278 stop is over 1.5x range below close, and $326 target offers about 1.58:1 after 0.1% each-way costs at the $296 entry ceiling, although valuation near 21.1x guided adjust"
    }
@@ -160,15 +160,15 @@
  "scoreboard": [
   {
    "model": "chatgpt",
-   "total_pnl": -18.22,
+   "total_pnl": -16.86,
    "win_rate": 0.3783783783783784,
    "positions": 38
   },
   {
    "model": "learner",
-   "total_pnl": -42.83,
+   "total_pnl": -40.98,
    "win_rate": 0.23333333333333334,
-   "positions": 32
+   "positions": 33
   },
   {
    "model": "grok",
@@ -177,28 +177,28 @@
    "positions": 27
   },
   {
-   "model": "fly_evo",
-   "total_pnl": -91.34,
-   "win_rate": 0.4069767441860465,
-   "positions": 354
+   "model": "claude",
+   "total_pnl": -108.21,
+   "win_rate": 0.26666666666666666,
+   "positions": 93
   },
   {
-   "model": "claude",
-   "total_pnl": -110.06,
-   "win_rate": 0.26666666666666666,
-   "positions": 92
+   "model": "fly_evo",
+   "total_pnl": -109.04,
+   "win_rate": 0.403954802259887,
+   "positions": 364
   },
   {
    "model": "fly",
-   "total_pnl": -131.91,
-   "win_rate": 0.46131805157593125,
-   "positions": 357
+   "total_pnl": -131.89,
+   "win_rate": 0.46089385474860334,
+   "positions": 367
   },
   {
    "model": "momentum",
-   "total_pnl": -240.33,
-   "win_rate": 0.41260744985673353,
-   "positions": 357
+   "total_pnl": -245.32,
+   "win_rate": 0.41456582633053224,
+   "positions": 367
   }
  ],
  "your_recent_lessons": [
@@ -643,21 +643,21 @@
   ],
   "baselines": {
    "fly": {
-    "n": 349,
-    "avg_return": -0.0045,
+    "n": 358,
+    "avg_return": -0.0044,
     "win_rate": 0.461,
-    "avg_vs_spy": -0.0006,
-    "stop_rate": 0.178,
-    "target_rate": 0.032,
+    "avg_vs_spy": -0.0003,
+    "stop_rate": 0.179,
+    "target_rate": 0.031,
     "reliable": true
    },
    "momentum": {
-    "n": 349,
-    "avg_return": -0.0074,
-    "win_rate": 0.413,
-    "avg_vs_spy": -0.0029,
-    "stop_rate": 0.186,
-    "target_rate": 0.009,
+    "n": 357,
+    "avg_return": -0.0071,
+    "win_rate": 0.415,
+    "avg_vs_spy": -0.0025,
+    "stop_rate": 0.185,
+    "target_rate": 0.008,
     "reliable": true
    },
    "learner": {
@@ -698,7 +698,7 @@
      "ci_low": -0.0186,
      "ci_high": 0.0015,
      "t": -1.66,
-     "p_beats_fly": 0.073,
+     "p_beats_fly": 0.071,
      "trades_needed": 88,
      "verdict": "Can't tell from luck yet"
     },
@@ -708,7 +708,7 @@
      "ci_low": -0.0172,
      "ci_high": 0.0291,
      "t": 0.5,
-     "p_beats_fly": 0.711,
+     "p_beats_fly": 0.693,
      "trades_needed": 172,
      "verdict": "Can't tell from luck yet"
     },
@@ -718,7 +718,7 @@
      "ci_low": -0.0422,
      "ci_high": -0.0004,
      "t": -2.0,
-     "p_beats_fly": 0.036,
+     "p_beats_fly": 0.026,
      "trades_needed": 122,
      "verdict": "Losing to the market"
     },
@@ -728,37 +728,37 @@
      "ci_low": -0.0236,
      "ci_high": 0.0112,
      "t": -0.7,
-     "p_beats_fly": 0.251,
+     "p_beats_fly": 0.245,
      "trades_needed": 81,
      "verdict": "Can't tell from luck yet"
     },
     "fly": {
-     "n": 339,
-     "avg_alpha": -0.0006,
-     "ci_low": -0.0043,
-     "ci_high": 0.0031,
-     "t": -0.31,
-     "p_beats_fly": 0.5,
+     "n": 348,
+     "avg_alpha": -0.0003,
+     "ci_low": -0.0039,
+     "ci_high": 0.0034,
+     "t": -0.14,
+     "p_beats_fly": 0.488,
      "trades_needed": 47,
      "verdict": "Can't tell from luck yet"
     },
     "fly_evo": {
-     "n": 334,
-     "avg_alpha": 0.002,
+     "n": 344,
+     "avg_alpha": 0.0019,
      "ci_low": -0.0018,
-     "ci_high": 0.0059,
-     "t": 1.03,
-     "p_beats_fly": 0.827,
-     "trades_needed": 51,
+     "ci_high": 0.0057,
+     "t": 1.01,
+     "p_beats_fly": 0.803,
+     "trades_needed": 50,
      "verdict": "Can't tell from luck yet"
     },
     "momentum": {
-     "n": 340,
-     "avg_alpha": -0.0029,
-     "ci_low": -0.0065,
-     "ci_high": 0.0007,
-     "t": -1.59,
-     "p_beats_fly": 0.195,
+     "n": 348,
+     "avg_alpha": -0.0025,
+     "ci_low": -0.006,
+     "ci_high": 0.0011,
+     "t": -1.37,
+     "p_beats_fly": 0.18,
      "trades_needed": 45,
      "verdict": "Can't tell from luck yet"
     }
