@@ -1,7 +1,7 @@
 {
  "you_are": "Claude",
  "model_key": "claude",
- "generated_at": "2026-12-04T16:35:20.725907-05:00",
+ "generated_at": "2026-12-04T21:26:50.763231-05:00",
  "tonight": {
   "run_date": "2026-12-06",
   "session": "2026-12-07",
@@ -238,16 +238,16 @@
    "positions": 27
   },
   {
+   "model": "fly_evo",
+   "total_pnl": -103.62,
+   "win_rate": 0.403954802259887,
+   "positions": 364
+  },
+  {
    "model": "claude",
    "total_pnl": -108.21,
    "win_rate": 0.26666666666666666,
    "positions": 93
-  },
-  {
-   "model": "fly_evo",
-   "total_pnl": -109.04,
-   "win_rate": 0.403954802259887,
-   "positions": 364
   },
   {
    "model": "fly",
