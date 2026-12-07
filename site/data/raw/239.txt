@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-12-06
+received (UTC): 2026-12-07 01:48:06.060520
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 126 stocks by trailing 20-session momentum through 2026-12-04.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NET",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "RKLB",
+   "momentum_score": 0.648402
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "IONQ",
+   "momentum_score": 0.517594
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PLTR",
+   "momentum_score": 0.443835
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CSCO",
+   "momentum_score": 0.430631
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MRVL",
+   "momentum_score": 0.41243
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "REGN",
+   "momentum_score": 0.385225
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "KLAC",
+   "momentum_score": 0.366333
+  }
+ ]
+}
