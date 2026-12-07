@@ -1,18 +1,14 @@
 {
  "you_are": "ChatGPT",
  "model_key": "chatgpt",
- "generated_at": "2026-12-06T20:48:39.069544-05:00",
+ "generated_at": "2026-12-07T04:48:47.493695-05:00",
  "tonight": {
-  "run_date": "2026-12-06",
-  "session": "2026-12-07",
-  "deadline": "2026-12-06 23:59 ET",
-  "upload_path": "inbox/chatgpt/2026-12-06.json"
+  "run_date": "2026-12-07",
+  "session": "2026-12-08",
+  "deadline": "2026-12-07 23:59 ET",
+  "upload_path": "inbox/chatgpt/2026-12-07.json"
  },
  "upcoming_pick_nights": [
-  {
-   "run_date": "2026-12-06",
-   "session": "2026-12-07"
-  },
   {
    "run_date": "2026-12-07",
    "session": "2026-12-08"
@@ -68,6 +64,10 @@
   {
    "run_date": "2026-12-27",
    "session": "2026-12-28"
+  },
+  {
+   "run_date": "2026-12-28",
+   "session": "2026-12-29"
   }
  ],
  "rules": {
