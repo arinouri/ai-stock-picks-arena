@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-07
+received (UTC): 2026-12-08 02:49:12.689018
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 349 completed EVO trades. Ranked 121 liquid stocks using only data through 2026-12-07.",
+ "observations": 349,
+ "exploration_seed": 202612080349,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "AAPL",
+   "sampled_score": -0.005703,
+   "expected_reward": -0.007379,
+   "uncertainty": 0.008032
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "HD",
+   "sampled_score": -0.006032,
+   "expected_reward": -0.007967,
+   "uncertainty": 0.007807
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "SO",
+   "sampled_score": -0.006112,
+   "expected_reward": -0.007673,
+   "uncertainty": 0.008616
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DUK",
+   "sampled_score": -0.006379,
+   "expected_reward": -0.006457,
+   "uncertainty": 0.008799
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "BRK.B",
+   "sampled_score": -0.006864,
+   "expected_reward": -0.006506,
+   "uncertainty": 0.008245
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PEP",
+   "sampled_score": -0.007416,
+   "expected_reward": -0.005937,
+   "uncertainty": 0.007311
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "QCOM",
+   "sampled_score": -0.007488,
+   "expected_reward": -0.01221,
+   "uncertainty": 0.007993
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "V",
+   "sampled_score": -0.007529,
+   "expected_reward": -0.009294,
+   "uncertainty": 0.008648
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "COP",
+   "sampled_score": -0.007703,
+   "expected_reward": -0.007798,
+   "uncertainty": 0.00715
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "BA",
+   "sampled_score": -0.007845,
+   "expected_reward": -0.008444,
+   "uncertainty": 0.008065
+  }
+ ]
+}
