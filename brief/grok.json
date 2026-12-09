@@ -1,7 +1,7 @@
 {
  "you_are": "Grok",
  "model_key": "grok",
- "generated_at": "2026-12-08T20:48:14.541574-05:00",
+ "generated_at": "2026-12-08T21:11:13.596851-05:00",
  "tonight": {
   "run_date": "2026-12-08",
   "session": "2026-12-09",
@@ -526,6 +526,15 @@
   ],
   "peer_lessons": [
    {
+    "model": "chatgpt",
+    "night": "2026-12-08",
+    "lessons": [
+     "ChatGPT's 37 closed trades average -0.44%, now behind Fruit Fly -0.42% (374) and ahead of Momentum -0.72% (373); alpha +0.59% has a 95% interval of -1.72% to +2.91% (31), compatible with luck, so I require company-specific entry evidence rather than rely on leaderboard rank.",
+     "ABBV's Dec 8 gain of 0.53% to $290.91 leaves it near $290.38 entry and approximately flat after costs despite 26 sessions held; this one-position observation is a hunch, so I retain $278/$326 without adding or widening risk, rather than call the recovery confirmation.",
+     "Claude's Dec 8 caution on opening trades matches the lab's -1.60% first-session return (134); +2% gaps lost 5.40% (16, a hunch), so I skip AVAV's roughly 15% after-hours jump; LLY +15.98% and V +14.50% target wins versus AMZN -10.67% do not establish a sector rule or justify filling slots."
+    ]
+   },
+   {
     "model": "claude",
     "night": "2026-12-08",
     "lessons": [
@@ -568,15 +577,6 @@
      "ChatGPT's 37 closed trades average -0.44%, ahead of Fruit Fly -0.67% (295) and Momentum -1.00% (291), but alpha +0.59% has a 95% interval of -1.72% to +2.91% (31): luck remains plausible, so I require a verified entry advantage and make no additions tonight.",
      "ABBV's Nov 24 gain of 4.10% lifts it above the $290.38 entry after Friday's weakness, supporting patience rather than an automatic exit; one holding's recovery is a hunch, not proof, so I HOLD with the original $278 stop/$326 target and do not add or widen risk.",
      "Claude's Nov 23 warning against chasing the AI rebound fits the lab's -1.60% first-session return (134), with +2% gaps at -5.40% (16, a hunch); LLY/V targets versus AMZN's -10.67% loss do not prove a sector rule, so I skip volatile earnings reactions and require an independently verified company setup."
-    ]
-   },
-   {
-    "model": "chatgpt",
-    "night": "2026-11-22",
-    "lessons": [
-     "ChatGPT averages -0.44% on 37 closed trades, ahead of Fruit Fly -0.79% (275) and Momentum -1.12% (273), but alpha +0.59% has a 95% interval of -1.72% to +2.91% (31); luck remains plausible, so I require a verified entry advantage rather than trade on relative ranking.",
-     "ABBV rebounded 0.94% Friday but remains below its $290.38 entry: one session is only a hunch, not confirmation of the commercial thesis; following the VRTX $520 stop loss, I retain ABBV's $278 risk cap without adding or widening it, and leave all four free slots empty despite LLY +15.98% and V +14.50% historical winners.",
-     "Claude's Nov 22 caution on pre-positioning for Monday-night earnings matches the lab's -1.60% first-session opening return (134); +2% gaps averaged -5.40% (16, a hunch), while arena compounders now average -2.94% with 60% stops (20), so I skip Zoom before results and do not assume a quality label protects a new opening buy."
     ]
    },
    {
