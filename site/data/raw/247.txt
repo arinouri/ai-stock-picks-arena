@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-12-08
+received (UTC): 2026-12-09 00:15:38.112302
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 120 stocks by trailing 20-session momentum through 2026-12-08.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "RBLX",
+   "momentum_score": 0.978489
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NET",
+   "momentum_score": 0.84
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DIS",
+   "momentum_score": 0.351327
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CMG",
+   "momentum_score": 0.202294
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "VZ",
+   "momentum_score": 0.193443
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PINS",
+   "momentum_score": 0.17786
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PG",
+   "momentum_score": 0.156131
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DDOG",
+   "momentum_score": 0.15466
+  }
+ ]
+}

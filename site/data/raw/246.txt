@@ -1,0 +1,92 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-08
+received (UTC): 2026-12-09 00:15:38.112302
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 360 completed EVO trades. Ranked 120 liquid stocks using only data through 2026-12-08.",
+ "observations": 360,
+ "exploration_seed": 202612090360,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "NIO",
+   "sampled_score": -0.000415,
+   "expected_reward": -0.005636,
+   "uncertainty": 0.009264
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "COIN",
+   "sampled_score": -0.001477,
+   "expected_reward": -0.007225,
+   "uncertainty": 0.008371
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "SOFI",
+   "sampled_score": -0.00253,
+   "expected_reward": -0.005814,
+   "uncertainty": 0.007175
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CRM",
+   "sampled_score": -0.00317,
+   "expected_reward": -0.005441,
+   "uncertainty": 0.007849
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MSTR",
+   "sampled_score": -0.004326,
+   "expected_reward": -0.006547,
+   "uncertainty": 0.013697
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "AAL",
+   "sampled_score": -0.004827,
+   "expected_reward": -0.005879,
+   "uncertainty": 0.006599
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ORCL",
+   "sampled_score": -0.004868,
+   "expected_reward": -0.009477,
+   "uncertainty": 0.006816
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "UBER",
+   "sampled_score": -0.005194,
+   "expected_reward": -0.004494,
+   "uncertainty": 0.007291
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NOW",
+   "sampled_score": -0.005301,
+   "expected_reward": -0.006338,
+   "uncertainty": 0.006355
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "BAC",
+   "sampled_score": -0.005398,
+   "expected_reward": -0.003882,
+   "uncertainty": 0.007763
+  },
+  {
+   "bucket": "compounder",
+   "ticker": "ENPH",
+   "sampled_score": -0.005728,
+   "expected_reward": -0.00934,
+   "uncertainty": 0.010177
+  }
+ ]
+}
