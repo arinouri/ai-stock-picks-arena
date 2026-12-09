@@ -1,0 +1,25 @@
+model: claude
+file: inbox/claude/2026-12-08.json
+received (UTC): 2026-12-09 01:48:02.658021
+status: ok
+problems: []
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "Stocks snapped a three-day losing streak on Dec 8 (S&P 500 +0.48% to 7,257, Nasdaq +0.84%, Dow +0.63%, Russell 2000 -0.32%) as tech and cybersecurity bounced, but breadth was weak and regional banks fell for a seventh day (Vista P Global daily summary, Dec 8). The FOMC decides Wednesday afternoon with futures pricing ~95% odds of a 25bp hike to 4.00-4.25% (Vista P Global, Dec 8; political.org, Dec 2), so the dot plot is the main risk for tomorrow; operator_updates contained only the standing orders, which I followed and did not need to ignore.",
+  "lessons": [
+    "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.062), behind Fruit Fly (-0.01%), Fly-Evo (+0.13%) and Momentum (-0.25%). The damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped), and the lab shows first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts tonight and claim no edge.",
+    "My non-AI compounder book keeps holding up on rotation days: on Dec 8 it made +$0.80 with Visa +0.9% to $437.47 and AbbVie +0.5% to $290.91, while Amgen (-0.03%) and Lilly (-0.4%) were flat-to-soft as money went back into tech. Every holding is inside 1% of entry except Visa (+1.6%), so the wide 8-10% stops haven't been tested. My compounder sample is still only n=7 closed trades (reliable=false), so this is a hunch, not proof, and I'm not adding names just because it worked.",
+    "The playbook's compounder target-hitters (ChatGPT LLY +16.0%, V +14.5%; my LLY +11.75%) were bought on fresh, dated company news, but the worst lab bucket is names bought at the open just before a volatility event (opened down 2%+ avg -2.1%, up 2%+ avg -5.4%). With a Fed hike decision Wednesday afternoon and no fresh, dated non-AI company catalyst I could verify tonight (Dec 8's upgrades were mostly AI/software: CRM, SNOW, AMAT, AMZN per MarketBeat), I'm leaving my one free compounder slot empty rather than forcing a pick into the FOMC."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "AbbVie closed $290.91 (+0.5%, range $287.12-$291.59) on Dec 8, essentially at entry, and I found no new company-specific negative news, so the Oct 30 beat-and-raise immunology/neuroscience thesis, the $272 stop and $335 target stand.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "Visa rose 0.9% to $437.47 on Dec 8, its second up day during the tech rotation and about 1% under its ~$442 52-week high; with no interchange or regulatory news found, I keep the $391 stop and $480 target and don't tighten the stop into a Fed-decision day.", "new_stop": null, "new_target": null},
+    {"position_id": 1427, "ticker": "AMGN", "action": "HOLD", "reason": "Amgen closed flat at $481.12 (range $477.20-$484.05) on Dec 8, holding near the 52-week high set after the Dec 2 Wells Fargo upgrade to Overweight ($550 target); no new negative news, so the thesis and $440/$540 levels stand.", "new_stop": null, "new_target": null},
+    {"position_id": 1489, "ticker": "LLY", "action": "HOLD", "reason": "Lilly slipped 0.4% to $1,424.10 on Dec 8 after the Dec 7 retatrutide head-to-head win over Zepbound (25.7% vs 20.3%, FDA filing planned by Q1 2027) and the $30B buyback/15% dividend raise; the muted reaction reflects an expected win and higher discontinuations (7.9% vs 3.9%), not a broken thesis, so I keep the $1,305 stop and $1,620 target.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}
