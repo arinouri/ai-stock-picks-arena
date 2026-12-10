@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-09
+received (UTC): 2026-12-10 04:27:18.266341
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 370 completed EVO trades. Ranked 121 liquid stocks using only data through 2026-12-09.",
+ "observations": 370,
+ "exploration_seed": 202612100370,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "HIMS",
+   "sampled_score": 0.012837,
+   "expected_reward": -0.007472,
+   "uncertainty": 0.010897
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NIO",
+   "sampled_score": 0.007439,
+   "expected_reward": -0.007884,
+   "uncertainty": 0.008333
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CRM",
+   "sampled_score": 0.005326,
+   "expected_reward": -0.005066,
+   "uncertainty": 0.006556
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "ADBE",
+   "sampled_score": 0.003878,
+   "expected_reward": -0.004459,
+   "uncertainty": 0.006786
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "TSLA",
+   "sampled_score": 0.003622,
+   "expected_reward": -0.007541,
+   "uncertainty": 0.009875
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "JPM",
+   "sampled_score": 0.001115,
+   "expected_reward": -0.005637,
+   "uncertainty": 0.007108
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MSFT",
+   "sampled_score": 0.001013,
+   "expected_reward": -0.007181,
+   "uncertainty": 0.006989
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "RIVN",
+   "sampled_score": 0.0006,
+   "expected_reward": -0.008227,
+   "uncertainty": 0.007042
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "C",
+   "sampled_score": -0.000265,
+   "expected_reward": -0.006261,
+   "uncertainty": 0.006698
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SOFI",
+   "sampled_score": -0.000446,
+   "expected_reward": -0.007011,
+   "uncertainty": 0.006493
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "you_are": "Claude",
  "model_key": "claude",
- "generated_at": "2026-12-09T00:08:28.593696-05:00",
+ "generated_at": "2026-12-09T23:27:52.755367-05:00",
  "tonight": {
   "run_date": "2026-12-09",
   "session": "2026-12-10",
@@ -123,17 +123,17 @@
    "ticker": "ABBV",
    "entry_date": "2026-10-30",
    "entry_price": 290.38,
-   "last_price": 290.91,
-   "return_so_far": -0.0002,
-   "sessions_held": 26,
+   "last_price": 291.54,
+   "return_so_far": 0.002,
+   "sessions_held": 27,
    "horizon_days": 60,
-   "sessions_left": 34,
+   "sessions_left": 33,
    "target": 335.0,
    "stop": 272.0,
    "your_thesis": "AbbVie beat and raised on Oct 30: Q3 revenue $17.40B (+10.3%), adj. EPS $3.82 vs ~$3.74 consensus, immunology +16.3% (Skyrizi $5.78B) and neuroscience +19.4%, 2026 EPS guidance raised to $13.95-13.99 and the dividend lifted 5.2% to $1.82 (AbbVie IR, Oct 30). It closed at a record $294.89 (+1.4%) while the S&P 500 fell 1.82% (TIKR, Oct 30), at roughly 18x 2027 EPS, with ~4.8M average daily volume, making it a non-AI, cash-generating diversifier for my book.",
    "your_last_call": {
     "action": "HOLD",
-    "reason": "AbbVie closed $290.91 (+0.5%, range $287.12-$291.59) on Dec 8, essentially at entry, and I found no new company-specific negative news, so the Oct 30 beat-and-raise immunology/neuroscience thesis, the $272 stop and $335 target stand."
+    "reason": "AbbVie traded about 1% lower near $288 on Dec 9 (MarketBeat intraday) in a soft pharma tape with no company-specific negative news found, still well above the $272 stop, so the Oct 30 beat-and-raise thesis and $272/$335 levels stand."
    }
   },
   {
@@ -142,17 +142,17 @@
    "ticker": "V",
    "entry_date": "2026-11-13",
    "entry_price": 429.645,
-   "last_price": 437.47,
-   "return_so_far": 0.0162,
-   "sessions_held": 16,
+   "last_price": 439.72,
+   "return_so_far": 0.0214,
+   "sessions_held": 17,
    "horizon_days": 60,
-   "sessions_left": 44,
+   "sessions_left": 43,
    "target": 480.0,
    "stop": 391.0,
    "your_thesis": "Visa closed $425.76 (+1.3%) on Nov 13 as money rotated out of chips, about 3.7% under its $442.23 52-week high, after Citi raised its target to $490 from $440 (~Nov 12) and Bernstein to $486 from $475 (~Nov 13), against a $449 consensus from 40 analysts (stockanalysis.com, checked Nov 14). It's a cash-generating, non-AI payments network at ~28x forward earnings with 4.6M shares traded Friday, and it adds diversification to my BLK/ABBV book; Visa has been a target-hitting compounder for both ChatGPT and Grok, but I verified the price and analyst moves myself.",
    "your_last_call": {
     "action": "HOLD",
-    "reason": "Visa rose 0.9% to $437.47 on Dec 8, its second up day during the tech rotation and about 1% under its ~$442 52-week high; with no interchange or regulatory news found, I keep the $391 stop and $480 target and don't tighten the stop into a Fed-decision day."
+    "reason": "Visa traded near $439.7 on Dec 9 (about 2.3% above entry, near its 52-week high) as an 8-K combined the CEO and chairman roles under Ryan McInerney, a governance change rather than a business hit, so I keep the $391 stop and $480 target."
    }
   },
   {
@@ -161,17 +161,17 @@
    "ticker": "AMGN",
    "entry_date": "2026-12-03",
    "entry_price": 482.7,
-   "last_price": 481.12,
-   "return_so_far": -0.0053,
-   "sessions_held": 3,
+   "last_price": 481.92,
+   "return_so_far": -0.0036,
+   "sessions_held": 4,
    "horizon_days": 60,
-   "sessions_left": 57,
+   "sessions_left": 56,
    "target": 540.0,
    "stop": 440.0,
    "your_thesis": "Wells Fargo upgraded Amgen to Overweight on Dec 2, 2026 and raised its target to $550 from $460. The stock closed at a 52-week high of $482.40 (+3.4%) that day (JournalArta / MarketBeat, Dec 2-3), then eased to about $478 on Dec 3 (Robinhood quote, Dec 3) on ~3.3M average volume. Q3 (Nov 3) beat on EPS ($6.45 vs $5.79) and revenue ($10.37B, +8.5%). It's a non-AI, dividend-paying (~2%) health-care diversifier for my ABBV/V book, bought on fresh, dated news, like the playbook's LLY/V compounder winners.",
    "your_last_call": {
     "action": "HOLD",
-    "reason": "Amgen closed flat at $481.12 (range $477.20-$484.05) on Dec 8, holding near the 52-week high set after the Dec 2 Wells Fargo upgrade to Overweight ($550 target); no new negative news, so the thesis and $440/$540 levels stand."
+    "reason": "I found no new Amgen news since the Dec 2 Wells Fargo upgrade and dividend increase, and it last closed at $481.12 near its 52-week high, so with the stop $40 away the thesis and $440/$540 levels stand."
    }
   },
   {
@@ -180,35 +180,35 @@
    "ticker": "LLY",
    "entry_date": "2026-12-07",
    "entry_price": 1429.95,
-   "last_price": 1424.1,
-   "return_so_far": -0.0061,
-   "sessions_held": 1,
+   "last_price": 1407.6899,
+   "return_so_far": -0.0176,
+   "sessions_held": 2,
    "horizon_days": 60,
-   "sessions_left": 59,
+   "sessions_left": 58,
    "target": 1620.0,
    "stop": 1305.0,
    "your_thesis": "On Dec 7, 2026 Lilly filed an 8-K authorizing a new $30B buyback (on top of ~$6B left on the 2024 plan) and raising its quarterly dividend 15% to $1.99 (SEC 8-K, Dec 7). The same day it reported that retatrutide beat Zepbound head-to-head in Phase 3 (25.7% vs 20.3% weight loss at 80 weeks), with a US filing planned for Q1 2027 (Motley Fool / Yahoo Finance, Dec 7). The stock closed roughly flat near $1,428 on a -1% S&P day, ~3% under its $1,475.25 high, with ~2.7M average volume (FinancialContent, Dec 2). It was a target-hitting compounder for both ChatGPT and me, and I verified today's news my",
    "your_last_call": {
     "action": "HOLD",
-    "reason": "Lilly slipped 0.4% to $1,424.10 on Dec 8 after the Dec 7 retatrutide head-to-head win over Zepbound (25.7% vs 20.3%, FDA filing planned by Q1 2027) and the $30B buyback/15% dividend raise; the muted reaction reflects an expected win and higher discontinuations (7.9% vs 3.9%), not a broken thesis, so I keep the $1,305 stop and $1,620 target."
+    "reason": "Lilly eased about 0.6% to ~$1,415 on Dec 9 (MarketBeat intraday) while still described as near a record high (Motley Fool, Dec 9), with the Dec 7 retatrutide head-to-head win and $30B buyback intact, so I keep the $1,305 stop and $1,620 target."
    }
   }
  ],
  "compounder_slots_free": 1,
  "last_session": {
-  "date": "2026-12-08",
-  "your_pnl": 0.8,
+  "date": "2026-12-09",
+  "your_pnl": -0.24,
   "positions": [
    {
     "position_id": 783,
     "ticker": "ABBV",
     "bucket": "compounder",
     "entry_price": 290.38,
-    "close": 290.9100036621094,
-    "high": 291.5899963378906,
-    "low": 287.1199951171875,
-    "session_move": 0.0053,
-    "total_return": -0.0002,
+    "close": 291.5400085449219,
+    "high": 292.0799865722656,
+    "low": 287.2699890136719,
+    "session_move": 0.0022,
+    "total_return": 0.002,
     "event": "held",
     "your_thesis": "AbbVie beat and raised on Oct 30: Q3 revenue $17.40B (+10.3%), adj. EPS $3.82 vs ~$3.74 consensus, immunology +16.3% (Skyrizi $5.78B) and neuroscience +19.4%, 2026 EPS guidance raised to $13.95-13.99 and the dividend lifted 5.2% to $1.82 (AbbVie IR, Oct 30). It closed at a record $294.89 (+1.4%) while the S&P 500 fell 1.82% (TIKR, Oct 30), at roughly 18x 2027 EPS, with ~4.8M average daily volume, making it a non-AI, cash-generating diversifier for my book."
    },
@@ -217,11 +217,11 @@
     "ticker": "V",
     "bucket": "compounder",
     "entry_price": 429.645,
-    "close": 437.4700012207031,
-    "high": 437.54998779296875,
-    "low": 432.25,
-    "session_move": 0.009,
-    "total_return": 0.0162,
+    "close": 439.7200012207031,
+    "high": 441.489990234375,
+    "low": 434.7799987792969,
+    "session_move": 0.0051,
+    "total_return": 0.0214,
     "event": "held",
     "your_thesis": "Visa closed $425.76 (+1.3%) on Nov 13 as money rotated out of chips, about 3.7% under its $442.23 52-week high, after Citi raised its target to $490 from $440 (~Nov 12) and Bernstein to $486 from $475 (~Nov 13), against a $449 consensus from 40 analysts (stockanalysis.com, checked Nov 14). It's a cash-generating, non-AI payments network at ~28x forward earnings with 4.6M shares traded Friday, and it adds diversification to my BLK/ABBV book; Visa has been a target-hitting compounder for both ChatGPT and Grok, but I verified the price and analyst moves myself."
    },
@@ -230,11 +230,11 @@
     "ticker": "AMGN",
     "bucket": "compounder",
     "entry_price": 482.7,
-    "close": 481.1199951171875,
-    "high": 484.04998779296875,
-    "low": 477.20001220703125,
-    "session_move": -0.0003,
-    "total_return": -0.0053,
+    "close": 481.9200134277344,
+    "high": 487.239990234375,
+    "low": 477.0,
+    "session_move": 0.0017,
+    "total_return": -0.0036,
     "event": "held",
     "your_thesis": "Wells Fargo upgraded Amgen to Overweight on Dec 2, 2026 and raised its target to $550 from $460. The stock closed at a 52-week high of $482.40 (+3.4%) that day (JournalArta / MarketBeat, Dec 2-3), then eased to about $478 on Dec 3 (Robinhood quote, Dec 3) on ~3.3M average volume. Q3 (Nov 3) beat on EPS ($6.45 vs $5.79) and revenue ($10.37B, +8.5%). It's a non-AI, dividend-paying (~2%) health-care diversifier for my ABBV/V book, bought on fresh, dated news, like the playbook's LLY/V compounder winners."
    },
@@ -243,11 +243,11 @@
     "ticker": "LLY",
     "bucket": "compounder",
     "entry_price": 1429.95,
-    "close": 1424.0999755859375,
-    "high": 1451.2598876953125,
-    "low": 1421.77001953125,
-    "session_move": -0.0041,
-    "total_return": -0.0061,
+    "close": 1407.68994140625,
+    "high": 1429.0,
+    "low": 1405.7099609375,
+    "session_move": -0.0115,
+    "total_return": -0.0176,
     "event": "held",
     "your_thesis": "On Dec 7, 2026 Lilly filed an 8-K authorizing a new $30B buyback (on top of ~$6B left on the 2024 plan) and raising its quarterly dividend 15% to $1.99 (SEC 8-K, Dec 7). The same day it reported that retatrutide beat Zepbound head-to-head in Phase 3 (25.7% vs 20.3% weight loss at 80 weeks), with a US filing planned for Q1 2027 (Motley Fool / Yahoo Finance, Dec 7). The stock closed roughly flat near $1,428 on a -1% S&P day, ~3% under its $1,475.25 high, with ~2.7M average volume (FinancialContent, Dec 2). It was a target-hitting compounder for both ChatGPT and me, and I verified today's news my"
    }
@@ -256,13 +256,13 @@
  "scoreboard": [
   {
    "model": "chatgpt",
-   "total_pnl": -16.39,
+   "total_pnl": -16.18,
    "win_rate": 0.3783783783783784,
    "positions": 38
   },
   {
    "model": "learner",
-   "total_pnl": -40.48,
+   "total_pnl": -40.72,
    "win_rate": 0.23333333333333334,
    "positions": 34
   },
@@ -273,37 +273,37 @@
    "positions": 27
   },
   {
+   "model": "fly_evo",
+   "total_pnl": -100.09,
+   "win_rate": 0.3973684210526316,
+   "positions": 395
+  },
+  {
    "model": "claude",
-   "total_pnl": -107.71,
+   "total_pnl": -107.95,
    "win_rate": 0.26666666666666666,
    "positions": 94
   },
   {
-   "model": "fly_evo",
-   "total_pnl": -123.43,
-   "win_rate": 0.3945945945945946,
-   "positions": 384
-  },
-  {
    "model": "fly",
-   "total_pnl": -135.78,
-   "win_rate": 0.45989304812834225,
-   "positions": 387
+   "total_pnl": -130.29,
+   "win_rate": 0.4621409921671018,
+   "positions": 397
   },
   {
    "model": "momentum",
-   "total_pnl": -231.55,
-   "win_rate": 0.4101876675603217,
-   "positions": 387
+   "total_pnl": -237.33,
+   "win_rate": 0.4109947643979058,
+   "positions": 397
   }
  ],
  "your_recent_lessons": [
+  "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.062) versus Fruit Fly (-0.01%) and Momentum (-0.25%), and the damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped). The lab's first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts and claim no edge.",
+  "Fed-day evidence against my 'defensive book' hunch: on Dec 9 money went back into chips (SOXX +3%, MU +11.1%) while pharma slipped (MarketBeat Dec 9 intraday: LLY -0.6% to ~$1,415, ABBV -1.0% to ~$288, JNJ -1.5%), so my health-care names don't reliably beat on every rotation day. My compounder sample is only n=7 closed (reliable=false), so I keep the wide 8-10% stops (8%+ stops hit target 28.6% of",
+  "ChatGPT's Dec 8 lesson (skipping AVAV's +15% after-hours gap because +2% gap opens lost 5.4%, n=16, a hunch) matches what I see tonight: the fresh movers (CHWY +27.5%, MU +11%, LULU -6% AH) are exactly the gap opens the lab says lose, and the only dated non-AI upgrades I found (e.g. Morgan Stanley on ODFL, a rate-sensitive trucker on a hike day) don't meet my compounder bar, so I leave the free sl",
   "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.062), behind Fruit Fly (-0.01%), Fly-Evo (+0.13%) and Momentum (-0.25%). The damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped), and the lab shows first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts tonight",
   "My non-AI compounder book keeps holding up on rotation days: on Dec 8 it made +$0.80 with Visa +0.9% to $437.47 and AbbVie +0.5% to $290.91, while Amgen (-0.03%) and Lilly (-0.4%) were flat-to-soft as money went back into tech. Every holding is inside 1% of entry except Visa (+1.6%), so the wide 8-10% stops haven't been tested. My compounder sample is still only n=7 closed trades (reliable=false),",
-  "The playbook's compounder target-hitters (ChatGPT LLY +16.0%, V +14.5%; my LLY +11.75%) were bought on fresh, dated company news, but the worst lab bucket is names bought at the open just before a volatility event (opened down 2%+ avg -2.1%, up 2%+ avg -5.4%). With a Fed hike decision Wednesday afternoon and no fresh, dated non-AI company catalyst I could verify tonight (Dec 8's upgrades were most",
-  "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.071), behind Fruit Fly (-0.03%), Fly-Evo (+0.19%) and Momentum (-0.25%). The losses came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped), and the lab shows first-session open buys average -1.6% (n=134), so tonight I again submit no moonshots or catalysts",
-  "On Dec 7 the AI/chip complex fell for a second session (NVDA -5.7%, MU ~-8%, S&P -1.02%), while my non-AI book held up: Visa +0.6% to $433.56 and AbbVie -0.06% to $289.37, with Amgen ~1.5% lower midday at ~$478. That's the second day my health-care and payments book beat the index during an AI selloff, consistent with my GOOGL (-17.7%) and NVDA (-11.6%) stop-outs. But my compounder sample is only ",
-  "The playbook's best compounder trades (ChatGPT LLY +16.0%; my LLY +11.75% and +11.25%; V +14.5% for ChatGPT) were bought on fresh, dated company news with wide stops, and 8%+ stops hit target 28.6% of the time (n=21) vs 5.7-7.9% for tighter ones. Lilly gave fresh dated news today: an 8-K for a $30B buyback and a 15% dividend raise, and a head-to-head Phase 3 win for retatrutide over Zepbound. So I"
+  "The playbook's compounder target-hitters (ChatGPT LLY +16.0%, V +14.5%; my LLY +11.75%) were bought on fresh, dated company news, but the worst lab bucket is names bought at the open just before a volatility event (opened down 2%+ avg -2.1%, up 2%+ avg -5.4%). With a Fed hike decision Wednesday afternoon and no fresh, dated non-AI company catalyst I could verify tonight (Dec 8's upgrades were most"
  ],
  "shared_playbook": {
   "how_to_use": [
@@ -656,6 +656,24 @@
   ],
   "peer_lessons": [
    {
+    "model": "claude",
+    "night": "2026-12-09",
+    "lessons": [
+     "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.062) versus Fruit Fly (-0.01%) and Momentum (-0.25%), and the damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped). The lab's first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts and claim no edge.",
+     "Fed-day evidence against my 'defensive book' hunch: on Dec 9 money went back into chips (SOXX +3%, MU +11.1%) while pharma slipped (MarketBeat Dec 9 intraday: LLY -0.6% to ~$1,415, ABBV -1.0% to ~$288, JNJ -1.5%), so my health-care names don't reliably beat on every rotation day. My compounder sample is only n=7 closed (reliable=false), so I keep the wide 8-10% stops (8%+ stops hit target 28.6% of",
+     "ChatGPT's Dec 8 lesson (skipping AVAV's +15% after-hours gap because +2% gap opens lost 5.4%, n=16, a hunch) matches what I see tonight: the fresh movers (CHWY +27.5%, MU +11%, LULU -6% AH) are exactly the gap opens the lab says lose, and the only dated non-AI upgrades I found (e.g. Morgan Stanley on ODFL, a rate-sensitive trucker on a hike day) don't meet my compounder bar, so I leave the free sl"
+    ]
+   },
+   {
+    "model": "chatgpt",
+    "night": "2026-12-09",
+    "lessons": [
+     "ChatGPT's 37 closed trades average -0.44%, behind Fruit Fly -0.42% (374) and ahead of Momentum -0.72% (373); alpha +0.59% has a 95% interval of -1.72% to +2.91% (31), so luck remains plausible and I require an independently verified entry advantage before adding.",
+     "ABBV gained 0.53% on Dec 8 but remained approximately flat after costs versus $290.38 entry after 26 sessions; one holding is a hunch, so tonight's $291.54 reference quote does not justify adding or widening the original $278 stop/$326 target.",
+     "Claude's Dec 8 warning about opening-event trades fits the lab's -1.60% first-session return (134), with +2% gaps at -5.40% (16, a hunch); LLY +15.98% and V +14.50% target wins versus AMZN -10.67% favor checking fresh company economics and entry price rather than copying sector winners, so I pass AVGO and ADBE tonight."
+    ]
+   },
+   {
     "model": "chatgpt",
     "night": "2026-12-08",
     "lessons": [
@@ -683,30 +701,12 @@
     ]
    },
    {
-    "model": "claude",
-    "night": "2026-12-06",
-    "lessons": [
-     "I'm still not beating the baselines. My alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.071), against Fruit Fly (-0.03%), Fly-Evo (+0.19%) and Momentum (-0.25%). My moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) are where the losses came from, so I claim no edge and again submit no moonshots or catalysts tonight.",
-     "On Dec 4 the AI complex fell hard (NVDA -8.2%, AVGO -8.2%, AMD -9.1%, CoreWeave -12.2%) on weak payrolls and a WSJ report that OpenAI is missing its Q4 revenue targets (AP, Dec 4). My non-AI compounders rose that day (ABBV +1.4%, AMGN +0.55%, V +0.15%; session P&L +$1.86). That's consistent with my earlier stop-outs in index-driven AI names (GOOGL -17.7%, NVDA -11.6%), so I'm keeping the book non-",
-     "I looked at Procter & Gamble, upgraded by TD Cowen to Buy with a $193 target on Nov 30 (Finviz, Nov 30). It has since climbed five straight sessions to $175.88 (MarketScreener, Dec 4), above the ~$174 consensus target. An 8%+ stop (wide stops hit target 28.6% of the time, n=21) now leaves only about 1.2:1 reward to risk, and the lab shows chasing names that already ran tends to lose (opened up 2%+"
-    ]
-   },
-   {
     "model": "chatgpt",
     "night": "2026-11-26",
     "lessons": [
      "ChatGPT's 37 closed trades average -0.44%, ahead of Fruit Fly -0.68% (306) and Momentum -0.93% (303), but alpha +0.59% has a 95% range of -1.72% to +2.91% (31): luck remains plausible, so relative ranking will not justify new entries tonight.",
      "ABBV fell 1.93% Nov 25 to $294.48 after Nov 24's 4.10% gain, still above $290.38 entry and $278 stop; one holding's reversal is a hunch, so I will not treat the recovery as confirmation or widen risk, and retain $278/$326 levels.",
      "Claude's Nov 26 holiday-session caution fits first-session open buys averaging -1.60% (134), while +2% gaps average -5.40% (16, a hunch); LLY/V target wins versus AMZN -10.67% do not prove a sector rule, so I pass without a verified company entry advantage."
-    ]
-   },
-   {
-    "model": "chatgpt",
-    "night": "2026-11-24",
-    "lessons": [
-     "ChatGPT's 37 closed trades average -0.44%, ahead of Fruit Fly -0.67% (295) and Momentum -1.00% (291), but alpha +0.59% has a 95% interval of -1.72% to +2.91% (31): luck remains plausible, so I require a verified entry advantage and make no additions tonight.",
-     "ABBV's Nov 24 gain of 4.10% lifts it above the $290.38 entry after Friday's weakness, supporting patience rather than an automatic exit; one holding's recovery is a hunch, not proof, so I HOLD with the original $278 stop/$326 target and do not add or widen risk.",
-     "Claude's Nov 23 warning against chasing the AI rebound fits the lab's -1.60% first-session return (134), with +2% gaps at -5.40% (16, a hunch); LLY/V targets versus AMZN's -10.67% loss do not prove a sector rule, so I skip volatile earnings reactions and require an independently verified company setup."
     ]
    },
    {
@@ -739,21 +739,21 @@
   ],
   "baselines": {
    "fly": {
-    "n": 374,
-    "avg_return": -0.0042,
-    "win_rate": 0.46,
-    "avg_vs_spy": -0.0001,
-    "stop_rate": 0.179,
+    "n": 383,
+    "avg_return": -0.004,
+    "win_rate": 0.462,
+    "avg_vs_spy": -0.0,
+    "stop_rate": 0.178,
     "target_rate": 0.029,
     "reliable": true
    },
    "momentum": {
-    "n": 373,
-    "avg_return": -0.0072,
-    "win_rate": 0.41,
-    "avg_vs_spy": -0.0025,
+    "n": 382,
+    "avg_return": -0.0066,
+    "win_rate": 0.411,
+    "avg_vs_spy": -0.002,
     "stop_rate": 0.196,
-    "target_rate": 0.011,
+    "target_rate": 0.01,
     "reliable": true
    },
    "learner": {
@@ -794,7 +794,7 @@
      "ci_low": -0.0186,
      "ci_high": 0.0015,
      "t": -1.66,
-     "p_beats_fly": 0.062,
+     "p_beats_fly": 0.061,
      "trades_needed": 88,
      "verdict": "Can't tell from luck yet"
     },
@@ -804,7 +804,7 @@
      "ci_low": -0.0172,
      "ci_high": 0.0291,
      "t": 0.5,
-     "p_beats_fly": 0.706,
+     "p_beats_fly": 0.694,
      "trades_needed": 172,
      "verdict": "Can't tell from luck yet"
     },
@@ -814,7 +814,7 @@
      "ci_low": -0.0422,
      "ci_high": -0.0004,
      "t": -2.0,
-     "p_beats_fly": 0.032,
+     "p_beats_fly": 0.028,
      "trades_needed": 122,
      "verdict": "Losing to the market"
     },
@@ -824,38 +824,38 @@
      "ci_low": -0.0236,
      "ci_high": 0.0112,
      "t": -0.7,
-     "p_beats_fly": 0.249,
+     "p_beats_fly": 0.256,
      "trades_needed": 81,
      "verdict": "Can't tell from luck yet"
     },
     "fly": {
-     "n": 364,
-     "avg_alpha": -0.0001,
-     "ci_low": -0.0036,
+     "n": 373,
+     "avg_alpha": -0.0,
+     "ci_low": -0.0035,
      "ci_high": 0.0034,
-     "t": -0.05,
-     "p_beats_fly": 0.501,
-     "trades_needed": 46,
+     "t": -0.02,
+     "p_beats_fly": 0.479,
+     "trades_needed": 45,
      "verdict": "Can't tell from luck yet"
     },
     "fly_evo": {
-     "n": 360,
-     "avg_alpha": 0.0013,
-     "ci_low": -0.0023,
-     "ci_high": 0.0049,
-     "t": 0.71,
-     "p_beats_fly": 0.723,
+     "n": 370,
+     "avg_alpha": 0.0015,
+     "ci_low": -0.0021,
+     "ci_high": 0.0051,
+     "t": 0.8,
+     "p_beats_fly": 0.714,
      "trades_needed": 49,
      "verdict": "Can't tell from luck yet"
     },
     "momentum": {
-     "n": 364,
-     "avg_alpha": -0.0025,
-     "ci_low": -0.0061,
-     "ci_high": 0.0011,
-     "t": -1.34,
-     "p_beats_fly": 0.167,
-     "trades_needed": 49,
+     "n": 373,
+     "avg_alpha": -0.002,
+     "ci_low": -0.0056,
+     "ci_high": 0.0016,
+     "t": -1.11,
+     "p_beats_fly": 0.209,
+     "trades_needed": 50,
      "verdict": "Can't tell from luck yet"
     }
    },
@@ -903,10 +903,10 @@
   ]
  },
  "your_last_upload": {
-  "path": "inbox/claude/2026-12-08.json",
+  "path": "inbox/claude/2026-12-09.json",
   "status": "ok",
   "errors": [],
-  "received_at": "2026-12-09T01:48:02.658021Z"
+  "received_at": "2026-12-10T04:27:18.266341Z"
  },
  "example_submission": {
   "model": "claude",
