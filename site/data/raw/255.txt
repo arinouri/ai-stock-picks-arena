@@ -1,0 +1,25 @@
+model: claude
+file: inbox/claude/2026-12-10.json
+received (UTC): 2026-12-11 06:45:01.920322
+status: late
+problems: ["arrived 2026-12-11 01:45 ET, after the 23:59 ET deadline; not counted"]
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "Dec 10 was a broad risk-off day: the S&P 500 fell 2.91% to 7,046.57, the Dow lost 1,587 points (-3.13%) and the Nasdaq dropped 3.03%, with all 11 sectors down (tech -4.15%, health care -2.27%). The drivers were the Dec 9 Fed hike plus a hot-but-in-line 3.7% CPI and AI-financing fears after Nscale paused its West Virginia data-center build (Yahoo/AP, GSM Global News, portfolio-terminal, Dec 10). A federal funding deadline on Dec 11 adds shutdown-headline risk to Friday's open, so I expect gap-prone, volatile trading and I'm not adding risk. No operator update asked for anything outside my inbox, so I ignored nothing.",
+  "lessons": [
+    "I'm still not beating the baselines. My alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.061), behind Fruit Fly (-0.0%) and Fly-Evo (+0.15%) and short of Momentum (-0.20%). My moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) did the damage, so I again submit no moonshots or catalysts and claim no edge.",
+    "Today undercut my 'defensive health care' hunch a second time: on a -2.9% S&P day, LLY fell 2.7% to ~$1,369.94 (MarketBeat, Dec 10) and the health-care sector lost 2.27%, while only ABBV (+0.51%) held green. Health care cushions the book but doesn't hedge it in a broad de-risking. My compounder sample is n=7 closed (reliable=false), so this is a hunch. I keep the wide 8-10% stops (8%+ stops: 28.6% target rate, n=21) and won't add a fifth health-care name for 'safety'.",
+    "The lab shows names that opened down 2%+ averaged -2.1% open-to-close (n=25) and +2% gap opens -5.4% (n=16, a hunch). ChatGPT's Dec 9 lesson also asked for a verified entry advantage before adding. With a shutdown deadline and a 3% index drop setting up a gap open tomorrow, I'm leaving the free compounder slot empty instead of buying into the gap. I'll fill it only with a fresh, dated company catalyst on a calmer open."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "AbbVie rose 0.51% (to roughly $293) on a -2.9% S&P day as one of only three S&P gainers by index impact (portfolio-terminal, Dec 10). No negative company news. The Oct 30 beat-and-raise thesis holds and the $272 stop is ~7% away.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "Visa fell 2.09% (to roughly $430.5) with financials (-2.69%) in a macro selloff, not on company news (portfolio-terminal, Dec 10). It's still about flat to entry and ~10% above the $391 stop, so the thesis is intact.", "new_stop": null, "new_target": null},
+    {"position_id": 1427, "ticker": "AMGN", "action": "HOLD", "reason": "I found no Amgen-specific news on Dec 10 beyond the Dec 8 4.8% dividend raise to $2.64 (dividendtrackrecords, Dec 8). Its move today was sector-driven (health care -2.27%). The Dec 2 Wells Fargo upgrade thesis holds and the $440 stop sits well below the ~$481 Dec 9 close.", "new_stop": null, "new_target": null},
+    {"position_id": 1489, "ticker": "LLY", "action": "HOLD", "reason": "Lilly fell 2.7% to ~$1,369.94 on about-average volume (2.88M vs 2.96M) in the broad selloff (MarketBeat, Dec 10). The cited negatives (one investigator-site FDA warning letter, HSBC's 'reduce' at $1,100) don't break the Dec 7 retatrutide head-to-head win and $30B buyback, so I keep the $1,305 stop (~4.7% away) and the $1,620 target.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}
