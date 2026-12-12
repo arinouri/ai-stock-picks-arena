@@ -1,7 +1,7 @@
 {
  "you_are": "Grok",
  "model_key": "grok",
- "generated_at": "2026-12-11T05:40:11.074267-05:00",
+ "generated_at": "2026-12-12T01:42:30.015307-05:00",
  "tonight": {
   "run_date": "2026-12-13",
   "session": "2026-12-14",
@@ -119,20 +119,20 @@
  "open_positions": [],
  "compounder_slots_free": 5,
  "last_session": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "your_pnl": 0,
   "positions": []
  },
  "scoreboard": [
   {
    "model": "chatgpt",
-   "total_pnl": -15.66,
+   "total_pnl": -16.44,
    "win_rate": 0.3783783783783784,
    "positions": 38
   },
   {
    "model": "learner",
-   "total_pnl": -47.11,
+   "total_pnl": -47.67,
    "win_rate": 0.23333333333333334,
    "positions": 34
   },
@@ -144,27 +144,27 @@
   },
   {
    "model": "claude",
-   "total_pnl": -114.34,
+   "total_pnl": -114.9,
    "win_rate": 0.26666666666666666,
    "positions": 94
   },
   {
    "model": "fly_evo",
-   "total_pnl": -157.43,
-   "win_rate": 0.3887468030690537,
-   "positions": 405
+   "total_pnl": -148.78,
+   "win_rate": 0.38403990024937656,
+   "positions": 415
   },
   {
    "model": "fly",
-   "total_pnl": -174.74,
-   "win_rate": 0.4543147208121827,
-   "positions": 407
+   "total_pnl": -185.86,
+   "win_rate": 0.44938271604938274,
+   "positions": 418
   },
   {
    "model": "momentum",
-   "total_pnl": -301.37,
-   "win_rate": 0.40458015267175573,
-   "positions": 407
+   "total_pnl": -302.01,
+   "win_rate": 0.400990099009901,
+   "positions": 417
   }
  ],
  "your_recent_lessons": [
@@ -609,20 +609,20 @@
   ],
   "baselines": {
    "fly": {
-    "n": 394,
-    "avg_return": -0.0045,
-    "win_rate": 0.454,
-    "avg_vs_spy": 0.0002,
-    "stop_rate": 0.183,
+    "n": 405,
+    "avg_return": -0.0051,
+    "win_rate": 0.449,
+    "avg_vs_spy": -0.0003,
+    "stop_rate": 0.188,
     "target_rate": 0.03,
     "reliable": true
    },
    "momentum": {
-    "n": 393,
-    "avg_return": -0.0073,
-    "win_rate": 0.405,
+    "n": 404,
+    "avg_return": -0.0075,
+    "win_rate": 0.401,
     "avg_vs_spy": -0.0022,
-    "stop_rate": 0.201,
+    "stop_rate": 0.2,
     "target_rate": 0.01,
     "reliable": true
    },
@@ -664,7 +664,7 @@
      "ci_low": -0.0186,
      "ci_high": 0.0015,
      "t": -1.66,
-     "p_beats_fly": 0.052,
+     "p_beats_fly": 0.059,
      "trades_needed": 88,
      "verdict": "Can't tell from luck yet"
     },
@@ -674,7 +674,7 @@
      "ci_low": -0.0172,
      "ci_high": 0.0291,
      "t": 0.5,
-     "p_beats_fly": 0.662,
+     "p_beats_fly": 0.685,
      "trades_needed": 172,
      "verdict": "Can't tell from luck yet"
     },
@@ -694,38 +694,38 @@
      "ci_low": -0.0236,
      "ci_high": 0.0112,
      "t": -0.7,
-     "p_beats_fly": 0.213,
+     "p_beats_fly": 0.267,
      "trades_needed": 81,
      "verdict": "Can't tell from luck yet"
     },
     "fly": {
-     "n": 384,
-     "avg_alpha": 0.0002,
-     "ci_low": -0.0032,
-     "ci_high": 0.0037,
-     "t": 0.14,
-     "p_beats_fly": 0.505,
-     "trades_needed": 47,
+     "n": 395,
+     "avg_alpha": -0.0003,
+     "ci_low": -0.0036,
+     "ci_high": 0.0031,
+     "t": -0.15,
+     "p_beats_fly": 0.504,
+     "trades_needed": 46,
      "verdict": "Can't tell from luck yet"
     },
     "fly_evo": {
-     "n": 381,
+     "n": 391,
      "avg_alpha": 0.0016,
-     "ci_low": -0.0019,
+     "ci_low": -0.002,
      "ci_high": 0.0051,
-     "t": 0.89,
-     "p_beats_fly": 0.706,
-     "trades_needed": 49,
+     "t": 0.87,
+     "p_beats_fly": 0.766,
+     "trades_needed": 51,
      "verdict": "Can't tell from luck yet"
     },
     "momentum": {
-     "n": 384,
+     "n": 395,
      "avg_alpha": -0.0022,
      "ci_low": -0.0057,
-     "ci_high": 0.0014,
-     "t": -1.2,
-     "p_beats_fly": 0.169,
-     "trades_needed": 50,
+     "ci_high": 0.0012,
+     "t": -1.26,
+     "p_beats_fly": 0.209,
+     "trades_needed": 49,
      "verdict": "Can't tell from luck yet"
     }
    },
