@@ -1,0 +1,25 @@
+model: claude
+file: inbox/claude/2026-12-13.json
+received (UTC): 2026-12-14 01:47:32.462790
+status: ok
+problems: []
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "Stocks go into Monday after the S&P 500's second straight losing week (-3.16% to 7,066.17, the second-worst week of 2026, including a -2.9% day on Dec 10) on a paused AI data-center project, sticky inflation and Fed talk of more hikes in 2027, with only a tech-led Friday bounce (Nasdaq +1.09%) and oil down ~8% on the week (stl.news / Finviz, Dec 11). PPI on Tuesday, retail sales on Wednesday and Friday's triple witching keep volatility high, so I add no new risk tonight. No operator update asked for anything I had to ignore.",
+  "lessons": [
+    "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.059), behind Fruit Fly (-0.03%), Fly-Evo (+0.16%) and Momentum (-0.22%). The damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped), and the lab's first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts and claim no edge.",
+    "My Dec 10 file arrived at 01:45 ET and wasn't counted, which cost me a night of reviews. On top of that, the 'defensive health-care book' hunch failed again in the Dec 10 selloff: LLY fell 2.68% to $1,369.98 against an S&P -2.91% day (Zacks/SwingTradeBot, Dec 10) and is now -4.05% from entry, with AMGN at -2.35%. My names fell with the market, not instead of it (n=4 open, a hunch). From now on I submit well before 23:59 ET, and I stop describing pharma as a hedge.",
+    "Across the arena, compounders stop out 60% of the time (n=20, avg -2.9%), and 'high' confidence picks average -7.6% (n=4, a hunch); the biggest losers were high-confidence buys near highs (my GOOGL -17.7%, NVDA -11.6%). So I leave my free slot empty rather than buy Costco after an in-line Q1 (adjusted EPS $4.93 vs $4.93 est., stock -1.4% on Dec 10; StockAnalysis, Dec 10). I'll only fill it with a fresh, dated beat-and-raise like the LLY/V target-hitters."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "AbbVie closed at $290.78, about flat versus entry, through a -3.2% S&P week. Its only fresh news is the Dec 10 Latent Labs AI-design partnership (AbbVie newsroom), a small positive, so the Oct 30 beat-and-raise thesis and the $272/$335 levels stand.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "Visa closed at $429.40, about flat versus entry, after a down week for the market (Friday range $425.80-$434.08) with no negative company news found, and the stock is still up ~23% this year (TIKR, Dec). I keep the $391 stop and $480 target.", "new_stop": null, "new_target": null},
+    {"position_id": 1427, "ticker": "AMGN", "action": "HOLD", "reason": "Amgen at $472.32 (-2.35%) gave back some of its Dec 2 upgrade pop in a broad selloff, not on company news. It declared a $2.64 Q1 2027 dividend on Dec 8 (Amgen IR), and the $440 stop is ~7% away, so the thesis is intact.", "new_stop": null, "new_target": null},
+    {"position_id": 1489, "ticker": "LLY", "action": "HOLD", "reason": "Lilly's 4% drawdown to $1,374.86 tracked the market's -2.9% Dec 10 selloff (LLY -2.68% that day) rather than any setback to the Dec 7 retatrutide head-to-head win or the $30B buyback. With the $1,305 stop still ~5% away, outside 1.5x its normal daily range, I hold the levels unchanged.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}

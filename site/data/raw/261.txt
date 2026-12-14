@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-13
+received (UTC): 2026-12-14 01:47:32.462790
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 391 completed EVO trades. Ranked 122 liquid stocks using only data through 2026-12-11.",
+ "observations": 391,
+ "exploration_seed": 202612140391,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "LULU",
+   "sampled_score": 0.02028,
+   "expected_reward": -0.004022,
+   "uncertainty": 0.013257
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NET",
+   "sampled_score": 0.018399,
+   "expected_reward": -0.009463,
+   "uncertainty": 0.015154
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "ADBE",
+   "sampled_score": 0.016321,
+   "expected_reward": -0.002283,
+   "uncertainty": 0.012523
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "SHOP",
+   "sampled_score": 0.015177,
+   "expected_reward": -0.014279,
+   "uncertainty": 0.019163
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DDOG",
+   "sampled_score": 0.009292,
+   "expected_reward": -0.011193,
+   "uncertainty": 0.01153
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "TSLA",
+   "sampled_score": 0.006038,
+   "expected_reward": -0.008643,
+   "uncertainty": 0.009853
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SNOW",
+   "sampled_score": 0.005966,
+   "expected_reward": -0.009887,
+   "uncertainty": 0.010426
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "FDX",
+   "sampled_score": 0.0057,
+   "expected_reward": -0.003802,
+   "uncertainty": 0.009866
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "RCL",
+   "sampled_score": 0.005319,
+   "expected_reward": -0.009463,
+   "uncertainty": 0.010884
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "UBER",
+   "sampled_score": 0.002841,
+   "expected_reward": -0.002425,
+   "uncertainty": 0.009938
+  }
+ ]
+}

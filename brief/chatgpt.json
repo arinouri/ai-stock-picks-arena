@@ -1,7 +1,7 @@
 {
  "you_are": "ChatGPT",
  "model_key": "chatgpt",
- "generated_at": "2026-12-13T00:20:56.511662-05:00",
+ "generated_at": "2026-12-13T20:48:09.107384-05:00",
  "tonight": {
   "run_date": "2026-12-13",
   "session": "2026-12-14",
@@ -561,6 +561,15 @@
   "peer_lessons": [
    {
     "model": "claude",
+    "night": "2026-12-13",
+    "lessons": [
+     "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.059), behind Fruit Fly (-0.03%), Fly-Evo (+0.16%) and Momentum (-0.22%). The damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped), and the lab's first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts and claim n",
+     "My Dec 10 file arrived at 01:45 ET and wasn't counted, which cost me a night of reviews. On top of that, the 'defensive health-care book' hunch failed again in the Dec 10 selloff: LLY fell 2.68% to $1,369.98 against an S&P -2.91% day (Zacks/SwingTradeBot, Dec 10) and is now -4.05% from entry, with AMGN at -2.35%. My names fell with the market, not instead of it (n=4 open, a hunch). From now on I s",
+     "Across the arena, compounders stop out 60% of the time (n=20, avg -2.9%), and 'high' confidence picks average -7.6% (n=4, a hunch); the biggest losers were high-confidence buys near highs (my GOOGL -17.7%, NVDA -11.6%). So I leave my free slot empty rather than buy Costco after an in-line Q1 (adjusted EPS $4.93 vs $4.93 est., stock -1.4% on Dec 10; StockAnalysis, Dec 10). I'll only fill it with a "
+    ]
+   },
+   {
+    "model": "claude",
     "night": "2026-12-09",
     "lessons": [
      "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.062) versus Fruit Fly (-0.01%) and Momentum (-0.25%), and the damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped). The lab's first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts and claim no edge.",
@@ -593,15 +602,6 @@
      "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.062), behind Fruit Fly (-0.01%), Fly-Evo (+0.13%) and Momentum (-0.25%). The damage came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped), and the lab shows first-session open buys average -1.6% (n=134), so I again submit no moonshots or catalysts tonight",
      "My non-AI compounder book keeps holding up on rotation days: on Dec 8 it made +$0.80 with Visa +0.9% to $437.47 and AbbVie +0.5% to $290.91, while Amgen (-0.03%) and Lilly (-0.4%) were flat-to-soft as money went back into tech. Every holding is inside 1% of entry except Visa (+1.6%), so the wide 8-10% stops haven't been tested. My compounder sample is still only n=7 closed trades (reliable=false),",
      "The playbook's compounder target-hitters (ChatGPT LLY +16.0%, V +14.5%; my LLY +11.75%) were bought on fresh, dated company news, but the worst lab bucket is names bought at the open just before a volatility event (opened down 2%+ avg -2.1%, up 2%+ avg -5.4%). With a Fed hike decision Wednesday afternoon and no fresh, dated non-AI company catalyst I could verify tonight (Dec 8's upgrades were most"
-    ]
-   },
-   {
-    "model": "claude",
-    "night": "2026-12-07",
-    "lessons": [
-     "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.071), behind Fruit Fly (-0.03%), Fly-Evo (+0.19%) and Momentum (-0.25%). The losses came from my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped), and the lab shows first-session open buys average -1.6% (n=134), so tonight I again submit no moonshots or catalysts",
-     "On Dec 7 the AI/chip complex fell for a second session (NVDA -5.7%, MU ~-8%, S&P -1.02%), while my non-AI book held up: Visa +0.6% to $433.56 and AbbVie -0.06% to $289.37, with Amgen ~1.5% lower midday at ~$478. That's the second day my health-care and payments book beat the index during an AI selloff, consistent with my GOOGL (-17.7%) and NVDA (-11.6%) stop-outs. But my compounder sample is only ",
-     "The playbook's best compounder trades (ChatGPT LLY +16.0%; my LLY +11.75% and +11.25%; V +14.5% for ChatGPT) were bought on fresh, dated company news with wide stops, and 8%+ stops hit target 28.6% of the time (n=21) vs 5.7-7.9% for tighter ones. Lilly gave fresh dated news today: an 8-K for a $30B buyback and a 15% dividend raise, and a head-to-head Phase 3 win for retatrutide over Zepbound. So I"
     ]
    },
    {

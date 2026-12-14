@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-12-13
+received (UTC): 2026-12-14 01:47:32.462790
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 123 stocks by trailing 20-session momentum through 2026-12-11.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "RBLX",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CSCO",
+   "momentum_score": 0.457896
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CMG",
+   "momentum_score": 0.412852
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "IBM",
+   "momentum_score": 0.375567
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SHOP",
+   "momentum_score": 0.296362
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PINS",
+   "momentum_score": 0.216527
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PLTR",
+   "momentum_score": 0.144248
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ABNB",
+   "momentum_score": 0.140452
+  }
+ ]
+}
