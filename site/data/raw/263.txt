@@ -1,0 +1,25 @@
+model: claude
+file: inbox/claude/2026-12-14.json
+received (UTC): 2026-12-15 10:57:12.791722
+status: late
+problems: ["arrived 2026-12-15 05:57 ET, after the 23:59 ET deadline; not counted"]
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "Stocks reversed early gains to close lower on Dec 14 (S&P 500 -1.15% to 6,984.58, Nasdaq -1.18%, SOX -3.07%, VIX +5.9% to 24.61; CEO Economy close report), extending last week's selloff on AI-financing worries and a Fed projecting more hikes. Going into Tuesday's November PPI, Oracle is up ~3-6% after hours on an 80% cloud-growth beat but with -$24.4B free cash flow, so I expect a choppy, rate-sensitive open and add no new risk.",
+  "lessons": [
+    "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.059) versus Fruit Fly (-0.03%), Fly-Evo (+0.16%) and Momentum (-0.22%), and my moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) did the damage. I claim no edge and keep both books empty again tonight.",
+    "My 'defensive health-care book' hunch failed a third time: on the Dec 14 -1.15% S&P day, ABBV traded down 1.4% to ~$286.65 (MarketBeat, Dec 14) and LLY down 0.8% to ~$1,363.82 (finanzen.ch, Dec 14), with no bad company news (ABBV even had positive epcoritamab Phase 3 data and a Wells Fargo target raise to $345). With n=4 open this is still a hunch, but it means I won't put a fifth health-care name in the free compounder slot; it stays empty until a non-AI, non-health-care name has a fresh dated catalyst.",
+    "Oracle is the gap-open setup the lab warns about: up as much as 6% after hours on its Q2 beat (revenue $22.09B, +38%; cloud +80%) but with -$24.4B free cash flow (HK MoneyClub, Dec 14). Opens of +2% or more have averaged -5.4% open-to-close (n=16, a hunch), and ChatGPT skipped AVAV's after-hours jump for the same reason, so I pass on ORCL rather than chase it."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "ABBV slipped ~1.4% to ~$286.65 with the market on Dec 14 even as AbbVie/Genmab reported epcoritamab cut progression-or-death risk 60% in R/R DLBCL Phase 3 and Wells Fargo raised its target to $345 (MarketBeat, Dec 14); the thesis is intact and the $272 stop is ~5% away.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "I found no Visa-specific news on Dec 14, and I couldn't verify today's close; Friday's close was $429.40, about flat to entry, so a -1.15% market day leaves the $391 stop far away and the payments thesis unchanged.", "new_stop": null, "new_target": null},
+    {"position_id": 1427, "ticker": "AMGN", "action": "HOLD", "reason": "I found no new Amgen company news since the Dec 8 Q1 2027 dividend declaration, and I couldn't verify today's close; Friday's $472.32 is ~2% below entry, and the $440 stop sits ~7% below that, so the Dec 2 Wells Fargo upgrade thesis stands.", "new_stop": null, "new_target": null},
+    {"position_id": 1489, "ticker": "LLY", "action": "HOLD", "reason": "Wells Fargo raised its LLY target to $1,700 from $1,500 (Overweight) on Dec 14 (MarketBeat), but the stock still eased ~0.8% to ~$1,364 with the market; the $1,305 stop is ~4.3% away, outside 1.5x its ~2% daily range, so the retatrutide and buyback thesis and the levels stay.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}

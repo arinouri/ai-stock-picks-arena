@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-12-14
+received (UTC): 2026-12-15 10:57:12.791722
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 121 stocks by trailing 20-session momentum through 2026-12-14.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "RBLX",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "momentum_score": 0.954538
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CSCO",
+   "momentum_score": 0.733062
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DIS",
+   "momentum_score": 0.333866
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CMG",
+   "momentum_score": 0.204932
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "VZ",
+   "momentum_score": 0.14107
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "LMT",
+   "momentum_score": 0.071824
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SNAP",
+   "momentum_score": 0.062737
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "GE",
+   "momentum_score": 0.059582
+  }
+ ]
+}
