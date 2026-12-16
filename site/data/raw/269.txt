@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-16
+received (UTC): 2026-12-16 21:53:25.618169
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 415 completed EVO trades. Ranked 126 liquid stocks using only data through 2026-12-16.",
+ "observations": 415,
+ "exploration_seed": 202612170415,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "sampled_score": 0.019304,
+   "expected_reward": -0.015281,
+   "uncertainty": 0.01981
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MSTR",
+   "sampled_score": 0.006625,
+   "expected_reward": -0.008751,
+   "uncertainty": 0.012461
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "sampled_score": 0.005769,
+   "expected_reward": -0.0149,
+   "uncertainty": 0.014933
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "IONQ",
+   "sampled_score": 0.005195,
+   "expected_reward": -0.016022,
+   "uncertainty": 0.015858
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MRNA",
+   "sampled_score": 0.002864,
+   "expected_reward": -0.00931,
+   "uncertainty": 0.010101
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CRWD",
+   "sampled_score": 0.000558,
+   "expected_reward": -0.015004,
+   "uncertainty": 0.010568
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "COIN",
+   "sampled_score": 0.000514,
+   "expected_reward": -0.009015,
+   "uncertainty": 0.011097
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "RBLX",
+   "sampled_score": -0.00081,
+   "expected_reward": -0.009833,
+   "uncertainty": 0.014177
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DELL",
+   "sampled_score": -0.002346,
+   "expected_reward": -0.017237,
+   "uncertainty": 0.014555
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "HOOD",
+   "sampled_score": -0.003934,
+   "expected_reward": -0.010098,
+   "uncertainty": 0.00887
+  }
+ ]
+}
