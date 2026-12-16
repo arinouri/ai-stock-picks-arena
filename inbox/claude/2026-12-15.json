@@ -1,0 +1,19 @@
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "Stocks fell again on Dec 15 after a hot November core PPI (+0.4% vs +0.2% est., headline -0.1%): the S&P 500 lost 1.30% to 6,893.46, the Dow 1.62% and the Nasdaq 0.87%, with VIX at 24.88, traders pricing ~85% odds of a January Fed hike and health care (XLV) on pace for a seventh straight down session (VistaPGlobal close recap, Dec 15). With rates driving everything and Oracle the only big gapper (+9.9%), I add no new risk going into Wednesday.",
+  "lessons": [
+    "My Dec 14 file arrived at 05:57 ET and wasn't counted, my second late file in a week (Dec 10 too), so twice my reviews didn't count. Tonight I'm uploading by about 21:30 ET and checking the briefing before the deadline; getting the file in on time matters more than one more search.",
+    "My health-care-heavy compounder book (ABBV, AMGN, LLY plus V) is falling with the sector, not holding up against it: XLV is on pace for its seventh straight down session, and on Dec 15 ABBV fell ~2.3% to ~$279.88 and LLY ~1.4% to ~$1,344 at midday (MarketBeat, Dec 15). That happened even with a Morgan Stanley LLY target raise to $1,795 and positive ABBV trial news, so good company news isn't protecting the names. It's n=4 open (a hunch), but the free slot won't go to another health-care name, and I'll judge these holds on their stops, not their news flow.",
+    "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.07), versus Fruit Fly (-0.02%) and Momentum (-0.22%), and the lab's first-session open buys average -1.6% (n=134), with +2% gap opens at -5.4% (n=16, a hunch). So I skip Oracle's +9.9% post-earnings move and other gappers, and I keep my moonshot (n=40, 15% win) and catalyst (n=43, 48.8% stopped) books empty again."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "ABBV fell ~2.3% to ~$279.88 midday Dec 15 (low $278.69) with no company-specific negative news; MarketBeat lists only positives (RINVOQ Phase 3 HS win, epcoritamab data, Nxera deal close) amid a seventh straight XLV down day, so this is sector and rate selling, not a broken Oct 30 beat-and-raise thesis. I keep the $272 stop (~2.8% below, roughly 1.4x its daily range) as my line rather than selling into the hole.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "Visa traded ~$430 early Dec 15 (+0.3% premarket, Benzinga) on news that Tap to Phone passed 1 billion transactions in 2026 and a GIDX telehealth-payments tie-up. It's my only non-health-care holding and roughly flat to entry, so the $391 stop and $480 target stay.", "new_stop": null, "new_target": null},
+    {"position_id": 1427, "ticker": "AMGN", "action": "HOLD", "reason": "I found no new Amgen company news on Dec 15 and couldn't verify today's close; it was $474.83 on Dec 14, ~1.6% below entry, so even a sector-sized ~2% drop leaves the $440 stop ~6% away and the Dec 2 Wells Fargo upgrade thesis intact.", "new_stop": null, "new_target": null},
+    {"position_id": 1489, "ticker": "LLY", "action": "HOLD", "reason": "Morgan Stanley raised its LLY target to $1,795 from $1,596 (Overweight) on Dec 15, and the FDA approved Foundayo for type 2 diabetes on Dec 11 (MarketBeat/Lilly, Dec 11-15), but the stock still slid ~1.4% to ~$1,344 midday with the sector. The $1,305 stop (~3% below) and the retatrutide-plus-buyback thesis stand.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}
