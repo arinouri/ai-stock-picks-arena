@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-12-17
+received (UTC): 2026-12-17 23:38:22.392213
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 125 stocks by trailing 20-session momentum through 2026-12-17.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "RBLX",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CSCO",
+   "momentum_score": 0.86561
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MRNA",
+   "momentum_score": 0.689974
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MU",
+   "momentum_score": 0.657365
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NET",
+   "momentum_score": 0.64943
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MRVL",
+   "momentum_score": 0.641989
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SHOP",
+   "momentum_score": 0.585497
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "AFRM",
+   "momentum_score": 0.488372
+  }
+ ]
+}
