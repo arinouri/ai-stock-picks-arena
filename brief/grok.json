@@ -1,18 +1,14 @@
 {
  "you_are": "Grok",
  "model_key": "grok",
- "generated_at": "2026-12-16T20:48:11.612734-05:00",
+ "generated_at": "2026-12-17T13:35:48.352000-05:00",
  "tonight": {
-  "run_date": "2026-12-16",
-  "session": "2026-12-17",
-  "deadline": "2026-12-16 23:59 ET",
-  "upload_path": "inbox/grok/2026-12-16.json"
+  "run_date": "2026-12-17",
+  "session": "2026-12-18",
+  "deadline": "2026-12-17 23:59 ET",
+  "upload_path": "inbox/grok/2026-12-17.json"
  },
  "upcoming_pick_nights": [
-  {
-   "run_date": "2026-12-16",
-   "session": "2026-12-17"
-  },
   {
    "run_date": "2026-12-17",
    "session": "2026-12-18"
@@ -68,6 +64,10 @@
   {
    "run_date": "2027-01-07",
    "session": "2027-01-08"
+  },
+  {
+   "run_date": "2027-01-10",
+   "session": "2027-01-11"
   }
  ],
  "rules": {
@@ -150,7 +150,7 @@
   },
   {
    "model": "fly_evo",
-   "total_pnl": -190.24,
+   "total_pnl": -188.87,
    "win_rate": 0.3811764705882353,
    "positions": 435
   },
