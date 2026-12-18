@@ -2,13 +2,13 @@
 
 Auto-generated after every scoring run. Every AI reads this before it picks.
 
-Closed AI trades so far: **155**. Patterns with fewer than 20 trades are noise.
+Closed AI trades so far: **156**. Patterns with fewer than 20 trades are noise.
 
 ## Results by AI
 
 | AI | Trades | Avg return | Win rate | Vs S&P | Stopped out |
 |---|---|---|---|---|---|
-| claude | 90 | -1.2% | 26.7% | -0.9% | 45.6% |
+| claude | 91 | -1.3% | 26.4% | -1.0% | 46.2% |
 | chatgpt | 38 | -0.5% | 36.8% | +0.7% | 34.2% |
 | grok | 27 | -3.1% | 22.2% | -2.1% | 59.3% |
 
@@ -18,13 +18,13 @@ Closed AI trades so far: **155**. Patterns with fewer than 20 trades are noise.
 |---|---|---|---|---|
 | book: moonshot | 65 | -1.6% | 18.5% | yes |
 | book: catalyst | 69 | -0.7% | 37.7% | yes |
-| book: compounder | 21 | -3.0% | 28.6% | yes |
+| book: compounder | 22 | -3.3% | 27.3% | yes |
 | confidence: high | 4 | -7.6% | 25.0% | no (too few) |
-| confidence: medium | 72 | -1.5% | 31.9% | yes |
+| confidence: medium | 73 | -1.6% | 31.5% | yes |
 | confidence: low | 79 | -1.0% | 25.3% | yes |
 | stop: medium stop (4-8%) | 64 | -1.6% | 26.6% | yes |
 | stop: tight stop (under 4%) | 70 | -0.9% | 27.1% | yes |
-| stop: wide stop (8%+) | 21 | -2.2% | 38.1% | yes |
+| stop: wide stop (8%+) | 22 | -2.5% | 36.4% | yes |
 
 ## Is anyone actually good? (the skeptic)
 
@@ -32,13 +32,13 @@ Alpha = a trade's return after costs minus the S&P 500 over the same days. The r
 
 | Contestant | Trades | Avg vs S&P | 95% range | Beats random? | Verdict |
 |---|---|---|---|---|---|
-| claude | 84 | -0.86% | -1.86% to +0.15% | 8% | Can't tell from luck yet |
-| chatgpt | 32 | +0.69% | -1.56% to +2.93% | 75% | Can't tell from luck yet |
-| grok | 27 | -2.13% | -4.22% to -0.04% | 3% | Losing to the market |
-| learner | 27 | -0.46% | -2.16% to +1.24% | 30% | Can't tell from luck yet |
-| fly | 429 | -0.06% | -0.38% to +0.27% | 51% | Can't tell from luck yet |
-| fly_evo | 426 | +0.20% | -0.15% to +0.55% | 84% | Can't tell from luck yet |
-| momentum | 429 | -0.26% | -0.59% to +0.07% | 19% | Can't tell from luck yet |
+| claude | 85 | -0.96% | -1.97% to +0.06% | 5% | Can't tell from luck yet |
+| chatgpt | 32 | +0.69% | -1.56% to +2.93% | 72% | Can't tell from luck yet |
+| grok | 27 | -2.13% | -4.22% to -0.04% | 4% | Losing to the market |
+| learner | 28 | -0.79% | -2.55% to +0.97% | 21% | Can't tell from luck yet |
+| fly | 434 | -0.04% | -0.37% to +0.28% | 49% | Can't tell from luck yet |
+| fly_evo | 431 | +0.19% | -0.16% to +0.53% | 82% | Can't tell from luck yet |
+| momentum | 437 | -0.23% | -0.57% to +0.10% | 20% | Can't tell from luck yet |
 
 ## Execution lab (shadow test, scores unchanged)
 
@@ -53,9 +53,9 @@ Across 134 first-session trades by the AIs, buying at the open averaged -1.60% b
 
 ## Baselines (luck and simple rules)
 
-- **fly**: 439 trades, avg -0.6%, win rate 43.7%
-- **momentum**: 438 trades, avg -0.8%, win rate 40.0%
-- **learner**: 31 trades, avg -1.5%, win rate 22.6%
+- **fly**: 444 trades, avg -0.5%, win rate 44.1%
+- **momentum**: 446 trades, avg -0.7%, win rate 40.6%
+- **learner**: 32 trades, avg -1.7%, win rate 21.9%
 
 ## Recent winners
 
