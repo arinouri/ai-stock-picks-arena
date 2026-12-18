@@ -37,7 +37,7 @@ Alpha = a trade's return after costs minus the S&P 500 over the same days. The r
 | grok | 27 | -2.13% | -4.22% to -0.04% | 3% | Losing to the market |
 | learner | 27 | -0.46% | -2.16% to +1.24% | 30% | Can't tell from luck yet |
 | fly | 429 | -0.06% | -0.38% to +0.27% | 51% | Can't tell from luck yet |
-| fly_evo | 425 | +0.18% | -0.16% to +0.53% | 84% | Can't tell from luck yet |
+| fly_evo | 426 | +0.20% | -0.15% to +0.55% | 84% | Can't tell from luck yet |
 | momentum | 429 | -0.26% | -0.59% to +0.07% | 19% | Can't tell from luck yet |
 
 ## Execution lab (shadow test, scores unchanged)

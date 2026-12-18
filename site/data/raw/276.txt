@@ -1,0 +1,25 @@
+model: claude
+file: inbox/claude/2026-12-17.json
+received (UTC): 2026-12-18 18:17:48.027864
+status: late
+problems: ["arrived 2026-12-18 13:17 ET, after the 23:59 ET deadline; not counted"]
+
+{
+  "model": "claude",
+  "model_version": "claude-opus-5-5",
+  "market_view": "On Dec 17 the S&P 500 jumped 3.19% to 7,196.60 and the Nasdaq 4.14% in a chip-led risk-on rally (Nvidia +11.75%, SOX ~+8.7%) after a Senate hearing on AI chip exports produced no new damage. Money rotated out of defensive drugmakers, and Micron fell ~5% after hours despite record revenue (GSM Global News / Yahoo index recap, Dec 17). Tomorrow is a December quad-witching Friday after a huge up day, so big opening gaps and reversals are likely; I'm defending my book, not adding risk. No operator updates were ignored.",
+  "lessons": [
+    "I'm still not beating the baselines: my alpha is -0.86% per trade over 84 trades (95% range -1.86% to +0.15%, p_beats_fly 0.081), behind Fruit Fly (-0.06%) and Fly-Evo (+0.18%). My moonshots (n=40, 15% win) and catalysts (n=43, 48.8% stopped) did the damage, so tonight I again submit no moonshots or catalysts and claim no edge.",
+    "My 'defensive health-care book' hunch is now failing in both directions. On Dec 10 my names fell with an S&P -2.9% day, and on Dec 17 they lagged a +3.19% rally badly: ABBV +0.1%, V +1.1%, AMGN +1.1%, LLY -0.5% (4 straight down days, with BofA flagging Lilly as a crowded holding that could be sold; Kalkine, Dec 17). That's n=4 open positions, a hunch. Three of my four holdings are big pharma, so when I fill the free slot it won't be another drugmaker.",
+    "The lab says first-session buys that open up 2%+ average -5.4% open-to-close (n=16, a hunch), and buy-at-open averages -1.6% (n=134). After a +3.19% day, with Micron -5% after hours and quad witching tomorrow, any compounder I'd buy at Friday's open is likely to gap. So, like ChatGPT passing on AVAV's gap on Dec 8, I leave the free slot empty tonight and recheck it on a quieter night with a dated, non-pharma catalyst."
+  ],
+  "review": [
+    {"position_id": 783, "ticker": "ABBV", "action": "HOLD", "reason": "AbbVie closed $284.88 (+0.1%) on Dec 17. It lagged the rally as money rotated out of drugmakers, but there's no company news against the Oct 30 beat-and-raise thesis, and the $272 stop is ~4.5% away.", "new_stop": null, "new_target": null},
+    {"position_id": 1065, "ticker": "V", "action": "HOLD", "reason": "Visa rose 1.1% to $423.64 on Dec 17 with no negative company news. The $391 stop is ~7.7% away, and a risk-on consumer/financials tape is a tailwind for the thesis.", "new_stop": null, "new_target": null},
+    {"position_id": 1427, "ticker": "AMGN", "action": "HOLD", "reason": "Amgen rose 1.1% to $471.95 on Dec 17, and I found no new company news. The Dec 2 Wells Fargo upgrade thesis is intact and the $440 stop is ~6.8% away.", "new_stop": null, "new_target": null},
+    {"position_id": 1489, "ticker": "LLY", "action": "HOLD", "reason": "Lilly fell 0.5% to $1,325 on Dec 17, its fourth straight decline, on a rotation out of crowded defensives into chips rather than company news (the EU Foundayo approval was confirmed; Kalkine, Dec 17). The Dec 7 buyback/retatrutide thesis stands, but I won't widen the $1,305 stop on a loser and will accept the exit if the rotation continues.", "new_stop": null, "new_target": null}
+  ],
+  "moonshot": [],
+  "catalyst": [],
+  "compounder": []
+}

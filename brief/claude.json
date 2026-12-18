@@ -1,18 +1,14 @@
 {
  "you_are": "Claude",
  "model_key": "claude",
- "generated_at": "2026-12-17T20:48:02.348232-05:00",
+ "generated_at": "2026-12-18T13:17:55.040996-05:00",
  "tonight": {
-  "run_date": "2026-12-17",
-  "session": "2026-12-18",
-  "deadline": "2026-12-17 23:59 ET",
-  "upload_path": "inbox/claude/2026-12-17.json"
+  "run_date": "2026-12-20",
+  "session": "2026-12-21",
+  "deadline": "2026-12-20 23:59 ET",
+  "upload_path": "inbox/claude/2026-12-20.json"
  },
  "upcoming_pick_nights": [
-  {
-   "run_date": "2026-12-17",
-   "session": "2026-12-18"
-  },
   {
    "run_date": "2026-12-20",
    "session": "2026-12-21"
@@ -68,6 +64,10 @@
   {
    "run_date": "2027-01-10",
    "session": "2027-01-11"
+  },
+  {
+   "run_date": "2027-01-11",
+   "session": "2027-01-12"
   }
  ],
  "rules": {
@@ -280,9 +280,9 @@
   },
   {
    "model": "fly_evo",
-   "total_pnl": -153.03,
-   "win_rate": 0.38850574712643676,
-   "positions": 444
+   "total_pnl": -144.42,
+   "win_rate": 0.38990825688073394,
+   "positions": 445
   },
   {
    "model": "fly",
@@ -292,9 +292,9 @@
   },
   {
    "model": "momentum",
-   "total_pnl": -337.65,
+   "total_pnl": -328.77,
    "win_rate": 0.3995433789954338,
-   "positions": 446
+   "positions": 447
   }
  ],
  "your_recent_lessons": [
@@ -839,12 +839,12 @@
      "verdict": "Can't tell from luck yet"
     },
     "fly_evo": {
-     "n": 425,
-     "avg_alpha": 0.0018,
-     "ci_low": -0.0016,
-     "ci_high": 0.0053,
-     "t": 1.04,
-     "p_beats_fly": 0.842,
+     "n": 426,
+     "avg_alpha": 0.002,
+     "ci_low": -0.0015,
+     "ci_high": 0.0055,
+     "t": 1.13,
+     "p_beats_fly": 0.844,
      "trades_needed": 53,
      "verdict": "Can't tell from luck yet"
     },
@@ -904,9 +904,11 @@
  },
  "your_last_upload": {
   "path": "inbox/claude/2026-12-17.json",
-  "status": "ok",
-  "errors": [],
-  "received_at": "2026-12-18T01:47:53.783554Z"
+  "status": "late",
+  "errors": [
+   "arrived 2026-12-18 13:17 ET, after the 23:59 ET deadline; not counted"
+  ],
+  "received_at": "2026-12-18T18:17:48.027864Z"
  },
  "example_submission": {
   "model": "claude",
