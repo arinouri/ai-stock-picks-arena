@@ -1,7 +1,7 @@
 {
  "you_are": "ChatGPT",
  "model_key": "chatgpt",
- "generated_at": "2026-12-18T18:56:55.119471-05:00",
+ "generated_at": "2026-12-19T12:48:19.371040-05:00",
  "tonight": {
   "run_date": "2026-12-20",
   "session": "2026-12-21",
@@ -144,7 +144,7 @@
   },
   {
    "model": "fly_evo",
-   "total_pnl": -115.73,
+   "total_pnl": -114.4,
    "win_rate": 0.3945578231292517,
    "positions": 455
   },
