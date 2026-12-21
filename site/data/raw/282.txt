@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-21
+received (UTC): 2026-12-21 21:47:55.917774
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 441 completed EVO trades. Ranked 122 liquid stocks using only data through 2026-12-21.",
+ "observations": 441,
+ "exploration_seed": 202612220441,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "MSTR",
+   "sampled_score": 0.008868,
+   "expected_reward": -0.011558,
+   "uncertainty": 0.014742
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CRM",
+   "sampled_score": 0.001661,
+   "expected_reward": -0.003559,
+   "uncertainty": 0.01353
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "HIMS",
+   "sampled_score": -0.002181,
+   "expected_reward": -0.013167,
+   "uncertainty": 0.013646
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "LULU",
+   "sampled_score": -0.0043,
+   "expected_reward": -0.007775,
+   "uncertainty": 0.012385
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NOW",
+   "sampled_score": -0.005044,
+   "expected_reward": -0.00831,
+   "uncertainty": 0.012271
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ADBE",
+   "sampled_score": -0.008111,
+   "expected_reward": -0.007202,
+   "uncertainty": 0.012173
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "BMY",
+   "sampled_score": -0.008971,
+   "expected_reward": -0.007135,
+   "uncertainty": 0.012693
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "OXY",
+   "sampled_score": -0.010488,
+   "expected_reward": -0.008951,
+   "uncertainty": 0.012506
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "GILD",
+   "sampled_score": -0.010662,
+   "expected_reward": -0.004712,
+   "uncertainty": 0.013165
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "WMT",
+   "sampled_score": -0.012488,
+   "expected_reward": -0.005733,
+   "uncertainty": 0.013071
+  }
+ ]
+}

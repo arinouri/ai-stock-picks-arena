@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-12-21
+received (UTC): 2026-12-21 21:47:55.917774
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 120 stocks by trailing 20-session momentum through 2026-12-21.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "RIVN",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "RBLX",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MU",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "IONQ",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CSCO",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "AVGO",
+   "momentum_score": 0.939982
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DDOG",
+   "momentum_score": 0.891593
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ARM",
+   "momentum_score": 0.886991
+  }
+ ]
+}
