@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-20
+received (UTC): 2026-12-21 01:46:56.418187
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 431 completed EVO trades. Ranked 122 liquid stocks using only data through 2026-12-18.",
+ "observations": 431,
+ "exploration_seed": 202612210431,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "IONQ",
+   "sampled_score": 0.024899,
+   "expected_reward": -0.024003,
+   "uncertainty": 0.01885
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "ZS",
+   "sampled_score": 0.023976,
+   "expected_reward": -0.01995,
+   "uncertainty": 0.016532
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "LCID",
+   "sampled_score": 0.020257,
+   "expected_reward": -0.019205,
+   "uncertainty": 0.018295
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MU",
+   "sampled_score": 0.018156,
+   "expected_reward": -0.018421,
+   "uncertainty": 0.017511
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MRVL",
+   "sampled_score": 0.017534,
+   "expected_reward": -0.021874,
+   "uncertainty": 0.016993
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PANW",
+   "sampled_score": 0.014887,
+   "expected_reward": -0.016319,
+   "uncertainty": 0.013136
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "KLAC",
+   "sampled_score": 0.010532,
+   "expected_reward": -0.017682,
+   "uncertainty": 0.015961
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ARM",
+   "sampled_score": 0.010473,
+   "expected_reward": -0.022948,
+   "uncertainty": 0.020273
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NVDA",
+   "sampled_score": 0.009245,
+   "expected_reward": -0.021485,
+   "uncertainty": 0.018902
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PLTR",
+   "sampled_score": 0.008315,
+   "expected_reward": -0.015575,
+   "uncertainty": 0.013874
+  }
+ ]
+}
