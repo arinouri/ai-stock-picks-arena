@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-22
+received (UTC): 2026-12-23 00:29:28.155457
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 452 completed EVO trades. Ranked 123 liquid stocks using only data through 2026-12-22.",
+ "observations": 452,
+ "exploration_seed": 202612230452,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "PG",
+   "sampled_score": 0.005444,
+   "expected_reward": -0.006581,
+   "uncertainty": 0.008545
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "BRK.B",
+   "sampled_score": 0.004802,
+   "expected_reward": -0.007596,
+   "uncertainty": 0.010823
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MCD",
+   "sampled_score": 0.003797,
+   "expected_reward": -0.008127,
+   "uncertainty": 0.00797
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DIS",
+   "sampled_score": 0.002236,
+   "expected_reward": -0.00844,
+   "uncertainty": 0.007413
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "SO",
+   "sampled_score": 0.002031,
+   "expected_reward": -0.006884,
+   "uncertainty": 0.008067
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DUK",
+   "sampled_score": 0.001996,
+   "expected_reward": -0.006653,
+   "uncertainty": 0.00824
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "RTX",
+   "sampled_score": 0.001631,
+   "expected_reward": -0.009084,
+   "uncertainty": 0.007888
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "INTU",
+   "sampled_score": 0.001569,
+   "expected_reward": -0.008358,
+   "uncertainty": 0.008135
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "AMGN",
+   "sampled_score": 0.001291,
+   "expected_reward": -0.007629,
+   "uncertainty": 0.007527
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "PEP",
+   "sampled_score": 0.000894,
+   "expected_reward": -0.007713,
+   "uncertainty": 0.007974
+  }
+ ]
+}
