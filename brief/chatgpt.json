@@ -1,7 +1,7 @@
 {
  "you_are": "ChatGPT",
  "model_key": "chatgpt",
- "generated_at": "2026-12-23T14:41:16.143761-05:00",
+ "generated_at": "2026-12-23T19:21:14.716498-05:00",
  "tonight": {
   "run_date": "2026-12-23",
   "session": "2026-12-24",
@@ -119,7 +119,7 @@
  "open_positions": [],
  "compounder_slots_free": 5,
  "last_session": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "your_pnl": 0,
   "positions": []
  },
@@ -132,7 +132,7 @@
   },
   {
    "model": "learner",
-   "total_pnl": -56.14,
+   "total_pnl": -54.23,
    "win_rate": 0.21875,
    "positions": 34
   },
@@ -144,27 +144,27 @@
   },
   {
    "model": "fly_evo",
-   "total_pnl": -115.3,
-   "win_rate": 0.39826839826839827,
-   "positions": 475
+   "total_pnl": -106.84,
+   "win_rate": 0.39787234042553193,
+   "positions": 485
   },
   {
    "model": "claude",
-   "total_pnl": -119.62,
+   "total_pnl": -116.83,
    "win_rate": 0.26373626373626374,
    "positions": 94
   },
   {
    "model": "fly",
-   "total_pnl": -176.58,
-   "win_rate": 0.4514038876889849,
-   "positions": 478
+   "total_pnl": -173.33,
+   "win_rate": 0.45454545454545453,
+   "positions": 488
   },
   {
    "model": "momentum",
-   "total_pnl": -301.45,
-   "win_rate": 0.4043010752688172,
-   "positions": 477
+   "total_pnl": -291.57,
+   "win_rate": 0.41350210970464135,
+   "positions": 487
   }
  ],
  "your_recent_lessons": [
@@ -609,20 +609,20 @@
   ],
   "baselines": {
    "fly": {
-    "n": 463,
-    "avg_return": -0.0043,
-    "win_rate": 0.451,
-    "avg_vs_spy": -0.0002,
-    "stop_rate": 0.184,
+    "n": 473,
+    "avg_return": -0.0044,
+    "win_rate": 0.455,
+    "avg_vs_spy": -0.0004,
+    "stop_rate": 0.182,
     "target_rate": 0.032,
     "reliable": true
    },
    "momentum": {
-    "n": 465,
-    "avg_return": -0.007,
-    "win_rate": 0.404,
-    "avg_vs_spy": -0.0026,
-    "stop_rate": 0.206,
+    "n": 474,
+    "avg_return": -0.0067,
+    "win_rate": 0.414,
+    "avg_vs_spy": -0.0024,
+    "stop_rate": 0.205,
     "target_rate": 0.015,
     "reliable": true
    },
@@ -664,7 +664,7 @@
      "ci_low": -0.0197,
      "ci_high": 0.0006,
      "t": -1.85,
-     "p_beats_fly": 0.039,
+     "p_beats_fly": 0.051,
      "trades_needed": 91,
      "verdict": "Can't tell from luck yet"
     },
@@ -674,7 +674,7 @@
      "ci_low": -0.0156,
      "ci_high": 0.0293,
      "t": 0.6,
-     "p_beats_fly": 0.747,
+     "p_beats_fly": 0.763,
      "trades_needed": 168,
      "verdict": "Can't tell from luck yet"
     },
@@ -684,7 +684,7 @@
      "ci_low": -0.0422,
      "ci_high": -0.0004,
      "t": -2.0,
-     "p_beats_fly": 0.029,
+     "p_beats_fly": 0.024,
      "trades_needed": 122,
      "verdict": "Losing to the market"
     },
@@ -694,37 +694,37 @@
      "ci_low": -0.0255,
      "ci_high": 0.0097,
      "t": -0.88,
-     "p_beats_fly": 0.207,
+     "p_beats_fly": 0.195,
      "trades_needed": 90,
      "verdict": "Can't tell from luck yet"
     },
     "fly": {
-     "n": 453,
-     "avg_alpha": -0.0002,
-     "ci_low": -0.0034,
-     "ci_high": 0.003,
-     "t": -0.12,
-     "p_beats_fly": 0.466,
-     "trades_needed": 47,
+     "n": 463,
+     "avg_alpha": -0.0004,
+     "ci_low": -0.0036,
+     "ci_high": 0.0027,
+     "t": -0.28,
+     "p_beats_fly": 0.484,
+     "trades_needed": 46,
      "verdict": "Can't tell from luck yet"
     },
     "fly_evo": {
-     "n": 452,
-     "avg_alpha": 0.0019,
-     "ci_low": -0.0015,
-     "ci_high": 0.0052,
-     "t": 1.1,
-     "p_beats_fly": 0.811,
+     "n": 460,
+     "avg_alpha": 0.0016,
+     "ci_low": -0.0017,
+     "ci_high": 0.005,
+     "t": 0.98,
+     "p_beats_fly": 0.803,
      "trades_needed": 52,
      "verdict": "Can't tell from luck yet"
     },
     "momentum": {
-     "n": 456,
-     "avg_alpha": -0.0026,
-     "ci_low": -0.0058,
-     "ci_high": 0.0007,
-     "t": -1.53,
-     "p_beats_fly": 0.157,
+     "n": 465,
+     "avg_alpha": -0.0024,
+     "ci_low": -0.0057,
+     "ci_high": 0.0008,
+     "t": -1.48,
+     "p_beats_fly": 0.193,
      "trades_needed": 50,
      "verdict": "Can't tell from luck yet"
     }

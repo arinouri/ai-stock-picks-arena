@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-23
+received (UTC): 2026-12-24 00:20:38.516620
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 460 completed EVO trades. Ranked 119 liquid stocks using only data through 2026-12-23.",
+ "observations": 460,
+ "exploration_seed": 202612240460,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "AAL",
+   "sampled_score": 0.009192,
+   "expected_reward": -0.013812,
+   "uncertainty": 0.010617
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "SNOW",
+   "sampled_score": 0.005288,
+   "expected_reward": -0.016109,
+   "uncertainty": 0.009627
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "KO",
+   "sampled_score": 0.002495,
+   "expected_reward": -0.007744,
+   "uncertainty": 0.008152
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "COST",
+   "sampled_score": 0.000924,
+   "expected_reward": -0.009224,
+   "uncertainty": 0.008098
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MCD",
+   "sampled_score": 0.000516,
+   "expected_reward": -0.008736,
+   "uncertainty": 0.008296
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "UAL",
+   "sampled_score": 0.000217,
+   "expected_reward": -0.013457,
+   "uncertainty": 0.009228
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "SCHW",
+   "sampled_score": 0.000169,
+   "expected_reward": -0.012206,
+   "uncertainty": 0.008402
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NEE",
+   "sampled_score": -0.000437,
+   "expected_reward": -0.010282,
+   "uncertainty": 0.007775
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "UNH",
+   "sampled_score": -0.001018,
+   "expected_reward": -0.009195,
+   "uncertainty": 0.00721
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ABBV",
+   "sampled_score": -0.001467,
+   "expected_reward": -0.009716,
+   "uncertainty": 0.007662
+  }
+ ]
+}
