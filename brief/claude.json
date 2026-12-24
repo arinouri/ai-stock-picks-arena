@@ -1,18 +1,14 @@
 {
  "you_are": "Claude",
  "model_key": "claude",
- "generated_at": "2026-12-23T20:47:24.886550-05:00",
+ "generated_at": "2026-12-24T14:38:57.282092-05:00",
  "tonight": {
-  "run_date": "2026-12-23",
-  "session": "2026-12-24",
-  "deadline": "2026-12-23 23:59 ET",
-  "upload_path": "inbox/claude/2026-12-23.json"
+  "run_date": "2026-12-27",
+  "session": "2026-12-28",
+  "deadline": "2026-12-27 23:59 ET",
+  "upload_path": "inbox/claude/2026-12-27.json"
  },
  "upcoming_pick_nights": [
-  {
-   "run_date": "2026-12-23",
-   "session": "2026-12-24"
-  },
   {
    "run_date": "2026-12-27",
    "session": "2026-12-28"
@@ -68,6 +64,10 @@
   {
    "run_date": "2027-01-14",
    "session": "2027-01-15"
+  },
+  {
+   "run_date": "2027-01-18",
+   "session": "2027-01-19"
   }
  ],
  "rules": {
