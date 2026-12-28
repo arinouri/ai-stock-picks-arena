@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-28
+received (UTC): 2026-12-28 22:12:09.206370
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 480 completed EVO trades. Ranked 118 liquid stocks using only data through 2026-12-28.",
+ "observations": 480,
+ "exploration_seed": 202612290480,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "IONQ",
+   "sampled_score": 0.008048,
+   "expected_reward": -0.007103,
+   "uncertainty": 0.016996
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "DDOG",
+   "sampled_score": 0.007029,
+   "expected_reward": -0.013849,
+   "uncertainty": 0.01193
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "ORCL",
+   "sampled_score": 0.005525,
+   "expected_reward": -0.014584,
+   "uncertainty": 0.011041
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "SNOW",
+   "sampled_score": 0.005262,
+   "expected_reward": -0.016619,
+   "uncertainty": 0.011597
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MRVL",
+   "sampled_score": 0.005172,
+   "expected_reward": -0.010679,
+   "uncertainty": 0.010918
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ADI",
+   "sampled_score": 0.004807,
+   "expected_reward": -0.014926,
+   "uncertainty": 0.011286
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "TXN",
+   "sampled_score": 0.0047,
+   "expected_reward": -0.014554,
+   "uncertainty": 0.011225
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ARM",
+   "sampled_score": 0.004468,
+   "expected_reward": -0.015192,
+   "uncertainty": 0.01159
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "ZS",
+   "sampled_score": 0.004382,
+   "expected_reward": -0.016304,
+   "uncertainty": 0.011576
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "AMD",
+   "sampled_score": 0.004105,
+   "expected_reward": -0.013972,
+   "uncertainty": 0.011502
+  }
+ ]
+}
