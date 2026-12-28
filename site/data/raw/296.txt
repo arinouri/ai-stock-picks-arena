@@ -1,0 +1,63 @@
+model: momentum
+file: internal/momentum/2026-12-27
+received (UTC): 2026-12-28 01:47:13.810561
+status: ok
+problems: []
+
+{
+ "version": "simple-momentum/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Rules baseline ranked 121 stocks by trailing 20-session momentum through 2026-12-24.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "SHOP",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "RBLX",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PANW",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "NET",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CSCO",
+   "momentum_score": 1.0
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "AVGO",
+   "momentum_score": 0.972413
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "IONQ",
+   "momentum_score": 0.953271
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MU",
+   "momentum_score": 0.793048
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DELL",
+   "momentum_score": 0.73369
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DDOG",
+   "momentum_score": 0.731374
+  }
+ ]
+}

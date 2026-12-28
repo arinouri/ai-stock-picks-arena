@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-27
+received (UTC): 2026-12-28 01:47:13.810561
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 470 completed EVO trades. Ranked 121 liquid stocks using only data through 2026-12-24.",
+ "observations": 470,
+ "exploration_seed": 202612280470,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "MSTR",
+   "sampled_score": -4e-06,
+   "expected_reward": -0.018745,
+   "uncertainty": 0.013099
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "LRCX",
+   "sampled_score": -0.002606,
+   "expected_reward": -0.007538,
+   "uncertainty": 0.009899
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "AMAT",
+   "sampled_score": -0.003054,
+   "expected_reward": -0.008243,
+   "uncertainty": 0.009694
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "CRM",
+   "sampled_score": -0.00372,
+   "expected_reward": -0.005117,
+   "uncertainty": 0.010134
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "LCID",
+   "sampled_score": -0.005041,
+   "expected_reward": -0.014965,
+   "uncertainty": 0.013088
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NVDA",
+   "sampled_score": -0.005168,
+   "expected_reward": -0.014907,
+   "uncertainty": 0.009731
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "KLAC",
+   "sampled_score": -0.005403,
+   "expected_reward": -0.009116,
+   "uncertainty": 0.010298
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NOW",
+   "sampled_score": -0.006126,
+   "expected_reward": -0.009586,
+   "uncertainty": 0.008468
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NIO",
+   "sampled_score": -0.00615,
+   "expected_reward": -0.016325,
+   "uncertainty": 0.009972
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "COIN",
+   "sampled_score": -0.006174,
+   "expected_reward": -0.019679,
+   "uncertainty": 0.011667
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+model: fly
+file: internal/fly/2026-12-27
+received (UTC): 2026-12-28 01:47:13.810561
+status: ok
+problems: []
+
+{
+ "version": "uniform-random",
+ "market_view": "Picked at random. If an AI can't beat this, its research isn't adding anything.",
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "AMD"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "HOOD"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "MS"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "SNAP"
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PINS"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "NET"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DKNG"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "TGT"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "OXY"
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "DVN"
+  }
+ ]
+}
