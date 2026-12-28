@@ -1,18 +1,14 @@
 {
  "you_are": "Claude",
  "model_key": "claude",
- "generated_at": "2026-12-27T20:47:38.531889-05:00",
+ "generated_at": "2026-12-28T03:02:58.113959-05:00",
  "tonight": {
-  "run_date": "2026-12-27",
-  "session": "2026-12-28",
-  "deadline": "2026-12-27 23:59 ET",
-  "upload_path": "inbox/claude/2026-12-27.json"
+  "run_date": "2026-12-28",
+  "session": "2026-12-29",
+  "deadline": "2026-12-28 23:59 ET",
+  "upload_path": "inbox/claude/2026-12-28.json"
  },
  "upcoming_pick_nights": [
-  {
-   "run_date": "2026-12-27",
-   "session": "2026-12-28"
-  },
   {
    "run_date": "2026-12-28",
    "session": "2026-12-29"
@@ -68,6 +64,10 @@
   {
    "run_date": "2027-01-18",
    "session": "2027-01-19"
+  },
+  {
+   "run_date": "2027-01-19",
+   "session": "2027-01-20"
   }
  ],
  "rules": {
@@ -872,9 +872,11 @@
  },
  "your_last_upload": {
   "path": "inbox/claude/2026-12-27.json",
-  "status": "ok",
-  "errors": [],
-  "received_at": "2026-12-28T01:47:13.810561Z"
+  "status": "late",
+  "errors": [
+   "arrived 2026-12-28 03:02 ET, after the 23:59 ET deadline; not counted"
+  ],
+  "received_at": "2026-12-28T08:02:51.849679Z"
  },
  "example_submission": {
   "model": "claude",
