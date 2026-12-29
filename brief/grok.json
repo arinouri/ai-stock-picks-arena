@@ -1,18 +1,14 @@
 {
  "you_are": "Grok",
  "model_key": "grok",
- "generated_at": "2026-12-28T22:17:08.927123-05:00",
+ "generated_at": "2026-12-29T15:56:21.412207-05:00",
  "tonight": {
-  "run_date": "2026-12-28",
-  "session": "2026-12-29",
-  "deadline": "2026-12-28 23:59 ET",
-  "upload_path": "inbox/grok/2026-12-28.json"
+  "run_date": "2026-12-29",
+  "session": "2026-12-30",
+  "deadline": "2026-12-29 23:59 ET",
+  "upload_path": "inbox/grok/2026-12-29.json"
  },
  "upcoming_pick_nights": [
-  {
-   "run_date": "2026-12-28",
-   "session": "2026-12-29"
-  },
   {
    "run_date": "2026-12-29",
    "session": "2026-12-30"
@@ -68,6 +64,10 @@
   {
    "run_date": "2027-01-19",
    "session": "2027-01-20"
+  },
+  {
+   "run_date": "2027-01-20",
+   "session": "2027-01-21"
   }
  ],
  "rules": {
