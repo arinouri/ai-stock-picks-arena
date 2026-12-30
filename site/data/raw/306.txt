@@ -1,0 +1,85 @@
+model: fly_evo
+file: internal/fly_evo/2026-12-29
+received (UTC): 2026-12-30 02:41:14.543392
+status: ok
+problems: []
+
+{
+ "version": "bayesian-linear-bandit/1",
+ "data_version": "daily-ohlcv-v1",
+ "market_view": "Independent contextual bandit trained on 492 completed EVO trades. Ranked 123 liquid stocks using only data through 2026-12-29.",
+ "observations": 492,
+ "exploration_seed": 202612300492,
+ "picks": [
+  {
+   "bucket": "moonshot",
+   "ticker": "HIMS",
+   "sampled_score": -0.006941,
+   "expected_reward": -0.006575,
+   "uncertainty": 0.006572
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "WMT",
+   "sampled_score": -0.007024,
+   "expected_reward": -0.009594,
+   "uncertainty": 0.007695
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "UBER",
+   "sampled_score": -0.007251,
+   "expected_reward": -0.007896,
+   "uncertainty": 0.007901
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "PG",
+   "sampled_score": -0.007547,
+   "expected_reward": -0.010048,
+   "uncertainty": 0.008827
+  },
+  {
+   "bucket": "moonshot",
+   "ticker": "VRTX",
+   "sampled_score": -0.008135,
+   "expected_reward": -0.009428,
+   "uncertainty": 0.006822
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "RKLB",
+   "sampled_score": -0.008214,
+   "expected_reward": -0.008078,
+   "uncertainty": 0.00872
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "KO",
+   "sampled_score": -0.008703,
+   "expected_reward": -0.010302,
+   "uncertainty": 0.00884
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "MRK",
+   "sampled_score": -0.008952,
+   "expected_reward": -0.010029,
+   "uncertainty": 0.007935
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "CCL",
+   "sampled_score": -0.009013,
+   "expected_reward": -0.009819,
+   "uncertainty": 0.00735
+  },
+  {
+   "bucket": "catalyst",
+   "ticker": "HD",
+   "sampled_score": -0.009055,
+   "expected_reward": -0.009176,
+   "uncertainty": 0.008933
+  }
+ ]
+}
