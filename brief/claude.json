@@ -1,7 +1,7 @@
 {
  "you_are": "Claude",
  "model_key": "claude",
- "generated_at": "2026-12-31T20:42:39.836843-05:00",
+ "generated_at": "2027-01-01T15:58:47.955799-05:00",
  "tonight": {
   "run_date": "2027-01-03",
   "session": "2027-01-04",
@@ -248,7 +248,7 @@
   },
   {
    "model": "fly_evo",
-   "total_pnl": -132.52,
+   "total_pnl": -134.31,
    "win_rate": 0.4097087378640777,
    "positions": 525
   },
